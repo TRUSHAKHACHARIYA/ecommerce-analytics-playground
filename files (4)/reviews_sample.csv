@@ -1,0 +1,201 @@
+review_id,order_id,product_id,customer_id,rating,sentiment,review_text,review_date,verified_purchase
+1,9,147,10203,5,Positive,"Great product, exactly as described.",2022-04-19,True
+2,9,1063,10203,5,Positive,Fast shipping and good quality.,2022-04-15,True
+3,9,4629,10203,5,Positive,"Works perfectly, would buy again.",2022-04-27,True
+4,9,3438,10203,5,Positive,"Works perfectly, would buy again.",2022-05-04,True
+5,10,4896,55788,3,Neutral,Decent but could be improved.,2025-07-19,True
+6,12,4158,122261,4,Positive,Really happy with this purchase.,2025-03-06,True
+7,12,274,122261,5,Positive,"Great product, exactly as described.",2025-03-10,True
+8,13,2982,113082,5,Positive,Good value for the price.,2025-09-11,True
+9,18,1609,38369,4,Positive,Fast shipping and good quality.,2024-07-11,True
+10,20,4717,96518,2,Negative,"Not what I expected, quality is poor.",2024-04-21,True
+11,20,443,96518,5,Positive,Fast shipping and good quality.,2024-04-16,True
+12,21,1392,99361,4,Positive,"Works perfectly, would buy again.",2022-11-30,True
+13,21,4891,99361,4,Positive,Exceeded my expectations!,2022-12-14,True
+14,22,4583,76838,4,Positive,"Great product, exactly as described.",2023-06-07,True
+15,23,4762,14782,3,Neutral,Met basic expectations.,2026-01-13,True
+16,23,4158,14782,5,Positive,"Great product, exactly as described.",2026-01-13,True
+17,26,15,114730,4,Positive,Really happy with this purchase.,2023-12-22,True
+18,29,4795,129961,5,Positive,Fast shipping and good quality.,2022-07-12,True
+19,35,2803,92759,4,Positive,Good value for the price.,2023-11-25,True
+20,38,1647,36967,5,Positive,"Works perfectly, would buy again.",2022-11-17,True
+21,40,4651,114872,5,Positive,"Great product, exactly as described.",2024-06-22,True
+22,41,3339,95841,1,Negative,Overpriced for what you get.,2025-08-06,True
+23,41,150,95841,3,Neutral,Met basic expectations.,2025-08-09,True
+24,43,2918,115724,5,Positive,Really happy with this purchase.,2024-12-09,True
+25,47,4412,90539,5,Positive,Fast shipping and good quality.,2022-08-20,False
+26,50,3155,80460,3,Neutral,"It's okay, does the job.",2023-11-01,True
+27,51,1499,78906,4,Positive,"Great product, exactly as described.",2023-09-09,True
+28,52,3944,30512,5,Positive,Good value for the price.,2025-12-17,True
+29,53,3962,138177,4,Positive,Really happy with this purchase.,2024-10-13,True
+30,57,677,42496,3,Neutral,Decent but could be improved.,2022-07-21,True
+31,61,2786,133681,2,Negative,"Arrived damaged, disappointed.",2024-01-12,True
+32,64,990,3932,4,Positive,Fast shipping and good quality.,2023-12-21,True
+33,66,1809,74961,4,Positive,Good value for the price.,2023-12-02,False
+34,67,1049,11675,5,Positive,Good value for the price.,2024-12-24,True
+35,68,209,128293,5,Positive,Good value for the price.,2023-11-29,True
+36,69,4921,73230,5,Positive,"Great product, exactly as described.",2025-04-29,True
+37,69,12,73230,4,Positive,Exceeded my expectations!,2025-04-20,True
+38,70,2613,54210,5,Positive,Fast shipping and good quality.,2023-12-26,True
+39,70,1716,54210,4,Positive,Good value for the price.,2023-12-10,True
+40,72,453,141488,4,Positive,"Works perfectly, would buy again.",2023-05-18,True
+41,73,4070,64918,5,Positive,"Works perfectly, would buy again.",2023-12-27,True
+42,76,1076,49635,1,Negative,"Arrived damaged, disappointed.",2023-12-12,True
+43,77,4334,15483,4,Positive,Exceeded my expectations!,2025-02-22,True
+44,80,675,72643,5,Positive,Fast shipping and good quality.,2022-11-15,True
+45,82,4318,341,2,Negative,Stopped working after a week.,2023-07-04,False
+46,83,1331,38309,3,Neutral,"Average product, nothing special.",2024-12-25,True
+47,84,1723,45502,3,Neutral,Decent but could be improved.,2022-11-23,True
+48,84,966,45502,5,Positive,Exceeded my expectations!,2022-12-15,True
+49,85,3977,133061,3,Neutral,"Average product, nothing special.",2022-07-05,True
+50,88,4038,42565,4,Positive,Good value for the price.,2022-11-10,True
+51,89,2684,87365,4,Positive,"Works perfectly, would buy again.",2025-03-17,True
+52,90,1536,10058,5,Positive,"Works perfectly, would buy again.",2023-01-17,True
+53,94,564,39537,1,Negative,"Arrived damaged, disappointed.",2024-03-21,True
+54,95,4078,536,4,Positive,Exceeded my expectations!,2023-08-22,True
+55,97,1591,126088,4,Positive,Really happy with this purchase.,2024-12-16,True
+56,100,2189,53022,4,Positive,Really happy with this purchase.,2022-10-23,True
+57,100,1356,53022,2,Negative,Would not recommend this item.,2022-10-25,True
+58,101,2895,111069,5,Positive,Good value for the price.,2022-03-09,True
+59,104,638,122566,5,Positive,Good value for the price.,2023-11-10,True
+60,104,2090,122566,5,Positive,Fast shipping and good quality.,2023-11-20,True
+61,105,14,73273,5,Positive,Exceeded my expectations!,2024-04-21,True
+62,107,994,135937,4,Positive,Exceeded my expectations!,2025-01-26,True
+63,107,1647,135937,5,Positive,Fast shipping and good quality.,2025-01-27,True
+64,109,1490,66935,5,Positive,"Great product, exactly as described.",2025-03-30,True
+65,113,84,83483,5,Positive,"Works perfectly, would buy again.",2025-03-02,True
+66,117,104,117808,5,Positive,"Great product, exactly as described.",2022-09-16,True
+67,118,2432,18577,4,Positive,Good value for the price.,2023-04-29,True
+68,118,979,18577,4,Positive,"Great product, exactly as described.",2023-05-07,True
+69,119,2989,20207,3,Neutral,"It's okay, does the job.",2022-05-14,True
+70,121,1919,97228,4,Positive,Good value for the price.,2025-06-24,True
+71,125,794,98378,4,Positive,Exceeded my expectations!,2024-01-25,True
+72,127,4360,8599,5,Positive,Really happy with this purchase.,2023-11-04,True
+73,129,4215,3446,5,Positive,Exceeded my expectations!,2025-03-31,True
+74,131,4169,58507,5,Positive,Really happy with this purchase.,2025-09-09,True
+75,131,3144,58507,2,Negative,"Not what I expected, quality is poor.",2025-08-30,True
+76,134,454,41657,3,Neutral,Decent but could be improved.,2022-11-16,True
+77,134,4435,41657,4,Positive,"Works perfectly, would buy again.",2022-10-27,True
+78,136,3108,83703,1,Negative,Shipping took way too long.,2024-12-29,True
+79,139,974,54360,5,Positive,Good value for the price.,2022-07-04,True
+80,139,1490,54360,5,Positive,Good value for the price.,2022-07-12,True
+81,141,4873,62337,4,Positive,"Works perfectly, would buy again.",2024-09-07,True
+82,141,80,62337,5,Positive,Really happy with this purchase.,2024-09-24,True
+83,142,1917,43096,3,Neutral,"It's okay, does the job.",2025-07-02,True
+84,143,3183,53925,2,Negative,Shipping took way too long.,2024-12-01,True
+85,148,3395,4228,2,Negative,"Arrived damaged, disappointed.",2022-01-28,True
+86,150,3549,30912,2,Negative,Would not recommend this item.,2023-04-04,True
+87,150,1212,30912,5,Positive,Exceeded my expectations!,2023-04-07,True
+88,151,3059,144391,5,Positive,"Great product, exactly as described.",2025-10-27,True
+89,155,3447,50330,4,Positive,"Works perfectly, would buy again.",2023-01-13,True
+90,161,1853,25953,3,Neutral,Met basic expectations.,2022-10-14,True
+91,162,1794,21496,5,Positive,Good value for the price.,2022-03-22,True
+92,167,3892,125874,5,Positive,Good value for the price.,2022-06-30,True
+93,168,1413,148989,4,Positive,Fast shipping and good quality.,2022-11-17,True
+94,169,2179,73107,3,Neutral,"It's okay, does the job.",2022-02-13,True
+95,169,4821,73107,2,Negative,Would not recommend this item.,2022-02-16,True
+96,170,2010,122085,5,Positive,Fast shipping and good quality.,2025-12-06,True
+97,176,441,96224,2,Negative,Would not recommend this item.,2024-12-03,True
+98,183,2274,69994,3,Neutral,"It's okay, does the job.",2023-07-20,True
+99,184,1751,53689,5,Positive,"Works perfectly, would buy again.",2022-12-05,True
+100,185,153,31741,5,Positive,Really happy with this purchase.,2023-01-10,True
+101,185,1487,31741,5,Positive,Exceeded my expectations!,2023-01-06,False
+102,186,1087,42587,5,Positive,"Great product, exactly as described.",2025-01-26,True
+103,193,926,34805,5,Positive,Exceeded my expectations!,2022-12-29,True
+104,193,604,34805,1,Negative,"Arrived damaged, disappointed.",2022-12-12,True
+105,195,4491,29483,3,Neutral,"Average product, nothing special.",2023-10-31,True
+106,197,266,119850,5,Positive,"Works perfectly, would buy again.",2025-08-30,True
+107,200,4572,99682,5,Positive,"Great product, exactly as described.",2024-03-06,True
+108,203,3996,12254,5,Positive,"Great product, exactly as described.",2025-10-16,True
+109,207,1079,17840,5,Positive,"Great product, exactly as described.",2025-11-04,True
+110,208,1846,1316,4,Positive,Exceeded my expectations!,2022-07-26,True
+111,211,1071,43389,1,Negative,"Arrived damaged, disappointed.",2023-12-13,True
+112,212,1387,111375,4,Positive,"Works perfectly, would buy again.",2024-09-03,True
+113,215,4868,62822,3,Neutral,"Average product, nothing special.",2024-12-12,True
+114,217,3176,40701,2,Negative,Stopped working after a week.,2025-06-12,True
+115,220,3769,48094,5,Positive,Exceeded my expectations!,2022-10-30,True
+116,220,4647,48094,2,Negative,Shipping took way too long.,2022-11-16,True
+117,221,3337,88894,5,Positive,"Works perfectly, would buy again.",2022-03-04,True
+118,227,3005,131208,5,Positive,Really happy with this purchase.,2022-09-11,True
+119,227,2496,131208,2,Negative,Stopped working after a week.,2022-09-22,True
+120,229,5022,66164,3,Neutral,"Average product, nothing special.",2025-09-11,True
+121,231,2151,133879,5,Positive,"Great product, exactly as described.",2023-11-29,True
+122,232,4694,105681,4,Positive,Good value for the price.,2022-01-29,False
+123,232,1002,105681,5,Positive,"Works perfectly, would buy again.",2022-01-12,True
+124,234,747,30119,3,Neutral,"Average product, nothing special.",2024-10-27,False
+125,235,3527,97187,2,Negative,"Not what I expected, quality is poor.",2024-08-23,True
+126,235,3105,97187,5,Positive,Good value for the price.,2024-08-14,True
+127,238,4036,104429,5,Positive,"Great product, exactly as described.",2025-07-12,True
+128,240,3437,60726,3,Neutral,"Average product, nothing special.",2023-12-22,True
+129,241,431,104389,4,Positive,"Great product, exactly as described.",2025-08-24,True
+130,250,3195,117979,4,Positive,Fast shipping and good quality.,2023-04-12,True
+131,251,658,92965,3,Neutral,Met basic expectations.,2022-04-21,True
+132,252,2531,48939,5,Positive,"Works perfectly, would buy again.",2024-07-08,True
+133,253,4146,135738,3,Neutral,"Average product, nothing special.",2023-06-01,True
+134,255,611,103059,2,Negative,"Not what I expected, quality is poor.",2024-01-15,True
+135,260,1363,49195,1,Negative,Would not recommend this item.,2024-01-19,True
+136,262,2480,117088,2,Negative,"Not what I expected, quality is poor.",2023-06-20,True
+137,263,2506,73518,5,Positive,"Works perfectly, would buy again.",2022-03-18,True
+138,266,4796,31181,5,Positive,"Works perfectly, would buy again.",2025-01-17,True
+139,266,1397,31181,5,Positive,Exceeded my expectations!,2025-01-26,True
+140,276,648,57383,4,Positive,Fast shipping and good quality.,2024-10-23,False
+141,278,672,142589,2,Negative,Stopped working after a week.,2023-02-15,True
+142,280,1279,10757,5,Positive,Exceeded my expectations!,2023-07-24,True
+143,284,2025,19077,4,Positive,Good value for the price.,2022-10-17,True
+144,288,3693,113637,5,Positive,Really happy with this purchase.,2022-05-04,True
+145,289,1712,139302,5,Positive,"Works perfectly, would buy again.",2022-08-03,True
+146,290,1078,18885,4,Positive,"Works perfectly, would buy again.",2025-11-16,True
+147,291,61,60537,5,Positive,Exceeded my expectations!,2022-06-03,True
+148,291,3237,60537,4,Positive,Fast shipping and good quality.,2022-06-04,True
+149,293,2972,100620,5,Positive,Good value for the price.,2024-01-07,True
+150,293,1546,100620,5,Positive,Exceeded my expectations!,2024-01-03,True
+151,293,4566,100620,5,Positive,Good value for the price.,2024-01-06,True
+152,295,1940,70475,5,Positive,"Great product, exactly as described.",2024-05-12,True
+153,295,2029,70475,3,Neutral,"It's okay, does the job.",2024-05-03,True
+154,298,1195,110169,4,Positive,"Great product, exactly as described.",2025-04-21,True
+155,299,2433,15832,5,Positive,Good value for the price.,2026-01-05,True
+156,299,53,15832,5,Positive,"Works perfectly, would buy again.",2025-12-19,True
+157,300,2456,71110,3,Neutral,"Average product, nothing special.",2025-06-26,True
+158,302,330,27496,4,Positive,Fast shipping and good quality.,2024-02-25,True
+159,304,1421,49899,4,Positive,Fast shipping and good quality.,2022-07-24,True
+160,304,23,49899,2,Negative,Stopped working after a week.,2022-07-30,True
+161,311,295,75877,4,Positive,"Works perfectly, would buy again.",2023-08-31,False
+162,312,2438,42134,4,Positive,"Works perfectly, would buy again.",2024-07-07,True
+163,313,2103,3651,4,Positive,Exceeded my expectations!,2023-02-06,True
+164,316,42,108154,5,Positive,"Great product, exactly as described.",2023-02-18,True
+165,318,3318,68685,4,Positive,"Great product, exactly as described.",2025-02-19,True
+166,319,2142,139570,4,Positive,"Works perfectly, would buy again.",2022-04-12,True
+167,323,1157,8690,5,Positive,"Works perfectly, would buy again.",2022-04-16,True
+168,324,1892,29682,5,Positive,Exceeded my expectations!,2023-02-19,True
+169,327,2143,77309,2,Negative,Stopped working after a week.,2022-01-09,True
+170,327,3642,77309,5,Positive,Good value for the price.,2022-01-21,True
+171,328,249,59548,4,Positive,Really happy with this purchase.,2025-08-01,True
+172,330,4630,12892,5,Positive,Good value for the price.,2023-07-16,True
+173,331,4426,20741,4,Positive,Exceeded my expectations!,2025-04-13,True
+174,337,2383,29637,5,Positive,Fast shipping and good quality.,2024-10-10,True
+175,339,3045,116410,5,Positive,Really happy with this purchase.,2024-11-22,True
+176,342,1911,11349,5,Positive,Really happy with this purchase.,2025-01-22,True
+177,342,2104,11349,5,Positive,"Great product, exactly as described.",2025-01-12,True
+178,348,2986,111181,5,Positive,Fast shipping and good quality.,2024-03-31,True
+179,351,4932,98468,5,Positive,Good value for the price.,2024-03-28,True
+180,352,2916,37046,4,Positive,Fast shipping and good quality.,2025-12-24,False
+181,356,2407,29227,5,Positive,Really happy with this purchase.,2023-12-10,True
+182,357,1793,15301,5,Positive,Good value for the price.,2022-03-23,True
+183,359,1066,25350,4,Positive,"Works perfectly, would buy again.",2023-11-11,True
+184,360,4098,123612,4,Positive,"Works perfectly, would buy again.",2022-07-16,True
+185,363,4800,147045,4,Positive,Fast shipping and good quality.,2023-10-03,False
+186,364,396,121937,4,Positive,"Works perfectly, would buy again.",2025-11-05,True
+187,366,136,40611,4,Positive,Fast shipping and good quality.,2022-06-17,True
+188,366,915,40611,4,Positive,Fast shipping and good quality.,2022-06-24,True
+189,366,4210,40611,5,Positive,Fast shipping and good quality.,2022-06-18,True
+190,366,3604,40611,5,Positive,Really happy with this purchase.,2022-06-15,True
+191,368,766,83983,4,Positive,"Works perfectly, would buy again.",2022-01-10,True
+192,369,3769,116699,5,Positive,"Works perfectly, would buy again.",2024-11-08,True
+193,370,648,38596,4,Positive,Fast shipping and good quality.,2024-02-07,False
+194,371,4625,100326,3,Neutral,Met basic expectations.,2024-09-11,True
+195,372,3301,116712,5,Positive,Good value for the price.,2023-11-11,True
+196,373,4799,141709,5,Positive,Exceeded my expectations!,2022-05-26,True
+197,373,4393,141709,5,Positive,"Works perfectly, would buy again.",2022-05-26,True
+198,377,3718,137980,5,Positive,Fast shipping and good quality.,2023-04-01,True
+199,379,4384,51005,5,Positive,"Works perfectly, would buy again.",2025-06-03,True
+200,381,2407,17893,4,Positive,Really happy with this purchase.,2022-12-04,True

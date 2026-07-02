@@ -1,0 +1,201 @@
+shipping_id,order_id,warehouse_id,carrier,ship_date,delivery_date,delivery_days,shipping_cost_usd,status,delayed
+1,2,5,Local Courier,2023-01-09,2023-01-10,1,7.83,Delivered,False
+2,4,4,DHL,2025-10-17,2025-10-19,2,1.71,Delivered,False
+3,5,2,FedEx,2023-12-09,2023-12-15,6,5.35,Delivered,False
+4,6,3,UPS,2025-10-17,2025-10-31,14,6.84,Delivered,False
+5,7,2,FedEx,2023-07-18,2023-07-21,3,1.0,Delivered,False
+6,9,4,DHL,2022-04-13,2022-04-18,5,2.21,Delivered,False
+7,10,4,DHL,2025-07-11,2025-07-14,3,18.67,Delivered,False
+8,11,2,DHL,2025-05-22,2025-05-24,2,2.84,Delivered,False
+9,12,1,UPS,2025-03-01,2025-03-04,3,4.7,Delivered,False
+10,13,4,FedEx,2025-08-18,2025-08-20,2,4.97,Delivered,False
+11,14,6,UPS,2024-07-27,2024-08-07,11,3.9,Delivered,False
+12,16,3,USPS,2025-01-31,2025-02-03,3,9.06,Delivered,False
+13,17,2,UPS,2024-05-02,2024-05-05,3,1.48,Delivered,False
+14,18,3,USPS,2024-07-09,2024-07-13,4,3.71,Delivered,False
+15,19,2,Local Courier,2023-06-10,2023-06-12,2,6.69,Delivered,False
+16,20,6,UPS,2024-04-05,2024-04-11,6,6.59,Delivered,False
+17,21,2,FedEx,2022-11-25,2022-12-01,6,7.08,Delivered,False
+18,22,2,Local Courier,2023-05-28,2023-06-03,6,5.96,Delivered,False
+19,23,5,FedEx,2025-12-22,2025-12-25,3,15.83,Delivered,False
+20,24,5,DHL,2023-01-24,2023-01-28,4,1.0,Returned,False
+21,25,1,FedEx,2022-01-16,2022-01-18,2,5.39,Returned,False
+22,26,1,USPS,2023-11-25,2023-11-30,5,17.23,Delivered,False
+23,27,2,DHL,2023-06-02,2023-06-05,3,2.66,Delivered,False
+24,28,2,DHL,2025-06-22,2025-06-24,2,6.86,Delivered,False
+25,29,3,FedEx,2022-07-06,2022-07-12,6,3.77,Delivered,False
+26,30,6,UPS,2025-11-13,2025-11-23,10,1.0,Delivered,False
+27,31,2,USPS,2024-03-18,2024-03-23,5,5.08,Delivered,False
+28,32,5,Local Courier,2023-08-16,2023-08-17,1,8.39,In Transit,False
+29,33,4,DHL,2025-12-09,2025-12-11,2,2.56,In Transit,False
+30,34,6,USPS,2024-01-29,2024-02-12,14,15.18,Delivered,True
+31,35,4,FedEx,2023-11-11,2023-11-16,5,17.87,Delivered,False
+32,36,5,USPS,2024-06-30,2024-07-17,17,10.72,Delivered,True
+33,37,1,UPS,2023-09-07,2023-09-11,4,7.38,Delivered,False
+34,38,2,DHL,2022-11-01,2022-11-09,8,19.34,Delivered,False
+35,39,6,FedEx,2025-03-02,2025-03-04,2,11.48,Returned,False
+36,40,1,Local Courier,2024-05-27,2024-05-28,1,5.09,Delivered,False
+37,41,4,UPS,2025-07-25,2025-07-27,2,5.24,Delivered,False
+38,42,3,USPS,2024-08-30,2024-09-03,4,8.61,In Transit,False
+39,43,2,USPS,2024-11-24,2024-11-30,6,1.88,Delivered,False
+40,44,5,DHL,2024-03-31,2024-04-03,3,3.67,In Transit,False
+41,45,6,UPS,2023-12-14,2023-12-30,16,6.2,Delivered,True
+42,46,4,UPS,2023-11-30,2023-12-02,2,1.71,Delivered,False
+43,47,4,USPS,2022-07-29,2022-08-03,5,10.53,Delivered,False
+44,48,5,Local Courier,2024-07-18,2024-07-24,6,6.64,Delivered,False
+45,49,3,Local Courier,2023-01-10,2023-01-12,2,3.53,Delivered,False
+46,50,6,USPS,2023-10-05,2023-10-08,3,4.21,Delivered,False
+47,51,1,FedEx,2023-09-09,2023-09-25,16,5.15,Delivered,True
+48,52,6,FedEx,2025-11-30,2025-12-05,5,2.24,Delivered,False
+49,53,5,FedEx,2024-10-10,2024-10-11,1,2.2,Delivered,False
+50,55,3,UPS,2023-06-19,2023-06-22,3,2.61,In Transit,False
+51,57,4,DHL,2022-06-30,2022-07-13,13,5.91,Delivered,False
+52,58,6,UPS,2022-12-23,2022-12-24,1,9.65,In Transit,False
+53,59,3,UPS,2025-02-20,2025-02-23,3,2.57,Returned,False
+54,60,4,FedEx,2022-01-23,2022-01-26,3,8.32,Returned,False
+55,61,4,USPS,2023-12-31,2024-01-02,2,5.62,Delivered,False
+56,62,6,FedEx,2025-03-13,2025-03-16,3,4.66,Delivered,False
+57,63,5,FedEx,2025-11-08,2025-11-13,5,19.01,Delivered,False
+58,64,2,FedEx,2023-12-17,2023-12-24,7,5.94,Delivered,False
+59,65,1,USPS,2024-11-13,2024-11-22,9,4.33,Delivered,False
+60,66,5,DHL,2023-11-22,2023-12-01,9,7.1,Delivered,False
+61,67,3,UPS,2024-11-30,2024-12-03,3,5.86,Delivered,False
+62,68,5,Local Courier,2023-11-25,2023-11-28,3,3.7,Delivered,False
+63,69,1,FedEx,2025-04-18,2025-04-25,7,11.53,Delivered,False
+64,70,2,FedEx,2023-12-04,2023-12-10,6,2.06,Delivered,False
+65,71,4,UPS,2022-07-02,2022-07-05,3,8.56,In Transit,False
+66,72,6,USPS,2023-05-14,2023-05-21,7,1.84,Delivered,False
+67,73,6,DHL,2023-12-21,2023-12-25,4,6.46,Delivered,False
+68,74,3,Local Courier,2025-02-03,2025-02-05,2,14.18,Delivered,False
+69,76,2,FedEx,2023-12-11,2023-12-14,3,2.92,Delivered,False
+70,77,3,Local Courier,2025-02-07,2025-02-17,10,27.43,Delivered,False
+71,78,6,DHL,2022-11-20,2022-11-25,5,11.17,Delivered,False
+72,80,2,UPS,2022-10-21,2022-10-23,2,5.73,Delivered,False
+73,82,2,Local Courier,2023-06-30,2023-07-02,2,16.48,Delivered,False
+74,83,1,FedEx,2024-12-02,2024-12-05,3,1.04,Delivered,False
+75,84,1,USPS,2022-11-21,2022-11-26,5,9.45,Delivered,False
+76,85,4,FedEx,2022-06-07,2022-06-11,4,11.28,Delivered,False
+77,86,3,DHL,2024-02-03,2024-02-04,1,4.65,Delivered,False
+78,87,3,DHL,2022-07-10,2022-07-12,2,6.48,Delivered,False
+79,88,1,USPS,2022-10-28,2022-11-03,6,7.26,Delivered,False
+80,89,2,DHL,2025-02-22,2025-02-26,4,5.63,Delivered,False
+81,90,2,FedEx,2023-01-14,2023-01-29,15,1.0,Delivered,True
+82,91,2,Local Courier,2025-10-27,2025-10-29,2,6.12,Delivered,False
+83,92,2,Local Courier,2024-12-04,2024-12-11,7,3.87,In Transit,False
+84,93,1,FedEx,2025-12-15,2025-12-20,5,4.46,Delivered,False
+85,94,5,DHL,2024-03-04,2024-03-08,4,9.2,Delivered,False
+86,95,4,DHL,2023-08-06,2023-08-10,4,3.9,Delivered,False
+87,97,4,Local Courier,2024-11-24,2024-12-06,12,16.38,Delivered,True
+88,98,4,UPS,2022-01-26,2022-02-02,7,4.46,Delivered,False
+89,99,3,USPS,2025-12-17,2025-12-19,2,1.1,Delivered,False
+90,100,4,DHL,2022-10-08,2022-10-11,3,10.88,Delivered,False
+91,101,1,USPS,2022-02-08,2022-02-13,5,11.11,Delivered,False
+92,102,5,USPS,2023-06-16,2023-07-02,16,3.75,Delivered,True
+93,103,3,FedEx,2025-07-03,2025-07-09,6,9.53,Delivered,False
+94,104,2,DHL,2023-10-23,2023-10-25,2,5.61,Delivered,False
+95,105,6,DHL,2024-03-24,2024-03-26,2,2.27,Delivered,False
+96,106,3,UPS,2024-11-02,2024-11-06,4,2.18,Returned,False
+97,107,1,DHL,2025-01-20,2025-01-24,4,5.61,Delivered,False
+98,108,4,Local Courier,2025-03-12,2025-03-16,4,7.07,Delivered,False
+99,109,6,Local Courier,2025-03-14,2025-03-22,8,10.72,Delivered,False
+100,110,2,DHL,2023-01-03,2023-01-09,6,3.54,Delivered,False
+101,111,1,USPS,2023-03-30,2023-04-01,2,2.54,Delivered,False
+102,113,3,Local Courier,2025-02-06,2025-02-07,1,3.64,Delivered,False
+103,115,4,UPS,2025-11-22,2025-11-26,4,2.95,In Transit,False
+104,116,1,Local Courier,2025-12-15,2025-12-17,2,1.89,Returned,False
+105,117,3,DHL,2022-09-09,2022-09-17,8,2.69,Delivered,False
+106,118,6,UPS,2023-04-18,2023-04-23,5,5.0,Delivered,False
+107,119,3,USPS,2022-04-25,2022-04-26,1,4.67,Delivered,False
+108,120,3,DHL,2023-12-06,2023-12-10,4,2.39,Delivered,False
+109,121,6,DHL,2025-06-19,2025-06-28,9,2.98,Delivered,False
+110,122,4,UPS,2023-03-19,2023-03-31,12,6.71,Delivered,False
+111,123,3,UPS,2024-05-29,2024-06-12,14,4.14,Delivered,False
+112,124,6,USPS,2023-03-09,2023-03-11,2,8.7,Delivered,False
+113,125,4,DHL,2024-01-03,2024-01-08,5,5.34,Delivered,False
+114,127,5,USPS,2023-10-24,2023-10-26,2,1.62,Delivered,False
+115,128,1,FedEx,2024-02-26,2024-03-01,4,1.0,Delivered,False
+116,129,4,UPS,2025-03-29,2025-03-31,2,2.64,Delivered,False
+117,130,4,Local Courier,2025-02-25,2025-02-28,3,3.27,Delivered,False
+118,131,3,DHL,2025-08-24,2025-08-28,4,13.74,Delivered,False
+119,132,2,Local Courier,2023-01-28,2023-01-29,1,7.56,In Transit,False
+120,133,6,UPS,2023-08-27,2023-08-30,3,9.3,Returned,False
+121,134,2,FedEx,2022-10-25,2022-10-28,3,7.38,Delivered,False
+122,135,6,Local Courier,2023-10-08,2023-10-11,3,1.0,Delivered,False
+123,136,3,Local Courier,2024-12-04,2024-12-09,5,7.55,Delivered,False
+124,137,2,Local Courier,2024-02-10,2024-02-13,3,2.1,Delivered,False
+125,139,6,UPS,2022-06-23,2022-06-26,3,3.95,Delivered,False
+126,140,1,Local Courier,2025-08-05,2025-08-15,10,5.33,Returned,False
+127,141,3,DHL,2024-08-28,2024-09-03,6,1.0,Delivered,False
+128,142,6,DHL,2025-06-22,2025-06-28,6,2.39,Delivered,False
+129,143,5,FedEx,2024-11-27,2024-11-30,3,13.04,Delivered,False
+130,144,4,USPS,2024-03-03,2024-03-04,1,4.32,Delivered,False
+131,145,5,FedEx,2022-12-23,2023-01-04,12,3.62,Delivered,True
+132,146,4,FedEx,2023-12-23,2023-12-30,7,7.88,Delivered,False
+133,147,5,USPS,2023-01-03,2023-01-06,3,9.09,Delivered,False
+134,148,1,DHL,2022-01-04,2022-01-08,4,5.69,Delivered,False
+135,150,4,USPS,2023-03-11,2023-03-27,16,2.1,Delivered,True
+136,151,4,USPS,2025-10-15,2025-10-17,2,6.55,Delivered,False
+137,152,5,Local Courier,2022-05-01,2022-05-04,3,3.28,Delivered,False
+138,153,3,FedEx,2024-02-18,2024-02-23,5,1.0,Returned,False
+139,154,3,FedEx,2025-08-26,2025-09-02,7,1.0,Delivered,False
+140,155,1,FedEx,2022-12-20,2022-12-23,3,5.33,Delivered,False
+141,156,4,DHL,2024-02-09,2024-02-26,17,2.55,Delivered,True
+142,157,3,UPS,2022-12-14,2022-12-25,11,5.24,Delivered,False
+143,158,1,FedEx,2023-10-28,2023-11-05,8,4.06,Delivered,False
+144,159,2,USPS,2023-03-18,2023-03-23,5,6.8,Delivered,False
+145,160,4,UPS,2022-11-29,2022-12-01,2,3.64,In Transit,False
+146,161,4,UPS,2022-09-20,2022-09-23,3,6.33,Delivered,False
+147,162,6,DHL,2022-03-17,2022-03-21,4,3.96,Delivered,False
+148,163,4,DHL,2025-04-03,2025-04-09,6,15.64,Delivered,True
+149,166,5,DHL,2023-01-30,2023-02-01,2,5.64,Delivered,False
+150,167,4,USPS,2022-06-06,2022-06-10,4,4.24,Delivered,False
+151,168,1,DHL,2022-11-08,2022-11-14,6,3.97,Delivered,False
+152,169,5,Local Courier,2022-01-19,2022-01-23,4,9.41,Delivered,False
+153,170,5,DHL,2025-11-23,2025-11-29,6,2.03,Delivered,False
+154,171,2,Local Courier,2024-10-18,2024-10-22,4,14.05,Delivered,False
+155,172,4,DHL,2025-12-01,2025-12-05,4,9.32,Delivered,False
+156,173,2,Local Courier,2024-06-11,2024-06-14,3,5.18,Returned,False
+157,174,6,USPS,2025-08-19,2025-08-20,1,2.79,Delivered,False
+158,175,5,UPS,2024-12-08,2024-12-12,4,13.11,Delivered,False
+159,176,4,DHL,2024-11-30,2024-12-12,12,15.08,Delivered,False
+160,177,4,Local Courier,2025-09-10,2025-09-21,11,10.18,Delivered,False
+161,178,3,USPS,2023-07-23,2023-07-28,5,10.22,Delivered,False
+162,179,3,FedEx,2022-07-05,2022-07-06,1,2.91,Delivered,False
+163,180,1,USPS,2023-01-30,2023-02-02,3,4.05,Returned,False
+164,181,2,Local Courier,2022-03-29,2022-04-03,5,1.0,Delivered,False
+165,182,3,Local Courier,2023-07-27,2023-07-28,1,9.36,In Transit,False
+166,183,5,Local Courier,2023-07-09,2023-07-13,4,19.85,Delivered,False
+167,184,6,DHL,2022-11-22,2022-11-24,2,2.59,Delivered,False
+168,185,2,UPS,2023-01-01,2023-01-07,6,9.72,Delivered,False
+169,186,2,UPS,2025-01-10,2025-01-14,4,6.37,Delivered,False
+170,187,2,FedEx,2024-07-12,2024-07-13,1,12.16,Delivered,False
+171,188,2,UPS,2024-11-18,2024-11-21,3,12.62,Delivered,False
+172,189,5,Local Courier,2025-01-05,2025-01-09,4,13.26,In Transit,False
+173,191,3,FedEx,2025-12-09,2025-12-11,2,6.81,Delivered,False
+174,193,1,DHL,2022-12-07,2022-12-08,1,2.25,Delivered,False
+175,194,5,DHL,2024-12-26,2024-12-30,4,13.7,Delivered,False
+176,195,3,USPS,2023-10-15,2023-10-19,4,15.75,Delivered,False
+177,196,2,FedEx,2022-10-17,2022-10-22,5,15.4,Delivered,False
+178,197,1,DHL,2025-08-06,2025-08-15,9,1.08,Delivered,False
+179,198,4,FedEx,2024-06-15,2024-06-20,5,2.58,Delivered,False
+180,199,2,DHL,2024-09-06,2024-09-10,4,2.95,Delivered,False
+181,200,2,UPS,2024-02-09,2024-02-14,5,1.18,Delivered,False
+182,201,4,USPS,2025-04-12,2025-04-15,3,8.26,Delivered,False
+183,202,5,USPS,2024-08-28,2024-08-30,2,9.88,In Transit,False
+184,203,3,USPS,2025-09-25,2025-09-28,3,5.86,Delivered,False
+185,204,1,FedEx,2025-07-09,2025-07-12,3,7.36,Delivered,False
+186,205,1,USPS,2025-04-29,2025-05-11,12,4.11,Delivered,True
+187,206,1,DHL,2025-10-03,2025-10-09,6,1.0,Returned,False
+188,207,3,FedEx,2025-10-29,2025-10-31,2,5.03,Delivered,False
+189,208,2,USPS,2022-07-16,2022-07-17,1,6.4,Delivered,False
+190,209,3,DHL,2023-12-23,2023-12-24,1,3.98,Delivered,False
+191,211,2,DHL,2023-11-27,2023-12-01,4,8.22,Delivered,False
+192,212,6,FedEx,2024-08-27,2024-09-05,9,2.45,Delivered,False
+193,213,3,DHL,2022-12-25,2023-01-02,8,3.76,Delivered,False
+194,214,6,UPS,2023-12-01,2023-12-12,11,8.62,Delivered,False
+195,215,2,Local Courier,2024-11-22,2024-11-26,4,8.78,Delivered,False
+196,216,3,DHL,2022-08-30,2022-09-04,5,6.64,In Transit,False
+197,217,3,Local Courier,2025-05-26,2025-05-30,4,6.96,Delivered,False
+198,219,1,DHL,2025-11-29,2025-11-30,1,5.81,Returned,False
+199,220,2,UPS,2022-10-25,2022-10-26,1,1.0,Delivered,False
+200,221,4,USPS,2022-02-15,2022-02-23,8,2.38,Delivered,False

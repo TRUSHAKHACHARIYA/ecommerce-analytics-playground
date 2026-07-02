@@ -1,0 +1,201 @@
+customer_id,customer_name,email,gender,birth_date,country,city,preferred_currency,signup_date,acquisition_channel,marketing_opt_in,is_churned,churn_date
+1,Dylan Walsh,torrestroy@yahoo.com,Male,1980-07-08,Spain,South Rickyview,EUR,2025-08-13,Affiliate,True,False,
+2,Denise Dean,weberandrew@yahoo.com,Male,1958-07-20,Germany,Lake Frank,EUR,2023-01-26,Organic Search,False,True,2024-09-06
+3,Alec Williams,mariahorr@hotmail.com,Non-binary,1985-10-27,United Kingdom,West Brandiview,GBP,2024-07-01,Direct,True,False,
+4,Charlene Garcia,angelica41@hotmail.com,Male,1980-09-11,Germany,Bishopstad,EUR,2025-07-06,Word of Mouth,False,False,
+5,Mike Acosta,francolauren@gmail.com,Male,1975-12-14,United States,West Danielle,USD,2023-08-12,Paid Social,False,False,
+6,Chris Snyder,xjones@gmail.com,Male,1975-06-20,Mexico,Elizabethberg,MXN,2024-10-19,Word of Mouth,True,False,
+7,Eric Lloyd,nelsonscott@yahoo.com,Male,1969-10-01,Germany,Bethview,EUR,2024-04-05,Referral,False,False,
+8,Mrs. Raven Rivera DVM,sandramiller@yahoo.com,Male,1968-11-19,Spain,West Amandastad,EUR,2025-10-17,Influencer,False,False,
+9,Amy Rowe,rtaylor@yahoo.com,Male,1961-01-24,United States,New Christinaton,USD,2023-08-16,Influencer,True,False,
+10,John Lee,thayes@yahoo.com,Male,1978-04-18,Germany,Collinsberg,EUR,2024-07-03,Paid Search,True,False,
+11,Ruth Clayton,michael81@gmail.com,Prefer not to say,1953-12-17,Brazil,Michellestad,BRL,2025-11-29,Paid Social,False,False,
+12,Randy Wright,amy40@gmail.com,Female,1967-02-01,United States,Michaelland,USD,2022-01-24,Organic Search,False,False,
+13,Jessica Rojas,,Female,1969-04-11,United States,North Sarahbury,USD,2025-09-08,Affiliate,True,False,
+14,Joel Wise,smithmeagan@hotmail.com,Prefer not to say,1989-07-27,United States,Greenton,USD,2025-11-03,Direct,False,False,
+15,Vickie Kennedy,lindakirby@yahoo.com,Female,2006-05-23,India,,INR,2022-11-11,Paid Search,True,False,
+16,Emily Morris,ronald35@hotmail.com,Male,1950-01-13,Canada,Williamschester,CAD,2025-02-21,Word of Mouth,True,False,
+17,Amanda Pineda,lisarivas@hotmail.com,Female,1973-11-22,Brazil,Peterschester,BRL,2025-11-03,Referral,True,False,
+18,Dawn Little,samuelharris@hotmail.com,Male,1990-04-18,United Kingdom,New Ryanport,GBP,2023-09-14,Paid Social,False,True,2024-09-06
+19,Stephen Boyer,michael62@gmail.com,Female,1961-02-02,United States,East Heatherfurt,USD,2023-10-21,Word of Mouth,False,False,
+20,Brian Chen,michael31@yahoo.com,Male,2003-12-22,India,Barbaraport,INR,2024-10-18,Word of Mouth,True,True,2025-09-13
+21,Christopher Hill,thompsonchad@gmail.com,Female,1955-07-20,United Kingdom,Scottshire,GBP,2024-04-09,Influencer,False,False,
+22,Richard Smith,matthewjackson@gmail.com,Prefer not to say,1999-10-01,Germany,Christinaport,EUR,2022-12-27,Email,False,False,
+23,Richard Alvarez,adamstamara@gmail.com,Male,1974-04-23,United Kingdom,Sarafort,GBP,2022-03-26,Email,True,False,
+24,Jacqueline Davis,tcherry@gmail.com,Female,1961-02-12,Japan,West Johntown,JPY,2023-03-16,Referral,True,False,
+25,Brandon Montgomery,jasonturner@yahoo.com,Female,2001-09-18,United States,Caitlynshire,USD,2023-03-26,Paid Search,True,False,
+26,Yolanda Garrett,simswanda@yahoo.com,Female,1964-08-12,United States,West Natalieshire,USD,2023-09-06,Influencer,False,True,2023-11-03
+27,Matthew Miles,olsenalex@gmail.com,Female,1969-02-01,United States,Morrisonside,USD,2024-02-23,Direct,True,True,2024-04-08
+28,Beth Hall,castillopatricia@gmail.com,Female,1969-01-02,Germany,East Richard,EUR,2024-10-21,Paid Social,False,False,
+29,Dr. Nicole Trujillo,atkinsonnathan@hotmail.com,Male,1958-04-16,Japan,Hodgesside,JPY,2025-10-11,Paid Social,False,False,
+30,Corey Norris,robinsonisabella@gmail.com,Male,1988-04-13,Brazil,Shortbury,BRL,2022-09-29,Word of Mouth,True,True,2024-04-27
+31,Chad Roach,ebony22@hotmail.com,Male,1968-11-19,India,Smithborough,INR,2022-05-10,Paid Social,True,False,
+32,Mr. Edward Terry,kelly58@hotmail.com,Female,1988-04-11,Canada,West Mark,CAD,2024-12-11,Paid Search,False,False,
+33,Cody Bailey,,Male,1979-06-22,Brazil,North Breannaton,BRL,2022-08-16,Email,True,False,
+34,Denise Guerra,bhuber@yahoo.com,Male,1985-07-07,India,Campbellfurt,INR,2025-03-09,Paid Search,False,False,
+35,Kristen Jones,xhill@hotmail.com,Female,1990-02-01,United States,Port Frank,USD,2022-10-11,Affiliate,False,False,
+36,Edward Baker,rfoley@hotmail.com,Male,2002-12-22,Spain,North Evanside,EUR,2022-02-27,Affiliate,True,False,
+37,Aaron Little,melissamoore@yahoo.com,Male,1997-02-14,United States,Amandaview,USD,2022-08-03,Paid Social,False,False,
+38,Cody Smith,taylorpalmer@yahoo.com,Female,1997-08-10,Canada,Johnshire,CAD,2024-12-01,Paid Social,False,False,
+39,Patty Allen,,Female,1993-10-22,Canada,Port Thomas,CAD,2025-02-16,Paid Social,False,False,
+40,Mary Ryan,joseph64@gmail.com,Male,1977-06-02,Germany,East Williamshire,EUR,2024-07-12,Affiliate,True,False,
+41,Joseph Jimenez,eric53@yahoo.com,Female,1998-03-01,Mexico,Port Rebecca,MXN,2023-08-06,Email,True,True,2025-04-13
+42,Lisa Morris,samuelsmith@gmail.com,Male,1951-03-13,United States,New Katherine,USD,2023-12-30,Paid Social,True,True,2025-09-05
+43,Ashley Mills,garciajames@gmail.com,Female,1968-08-10,United Kingdom,Lake Julie,GBP,2025-06-04,Direct,False,False,
+44,Russell Anderson,karahenderson@gmail.com,Female,1970-01-04,Australia,Mooreburgh,AUD,2024-02-22,Organic Search,False,False,
+45,Christina Washington,bsummers@yahoo.com,Male,1958-07-22,United Kingdom,South Andrefort,GBP,2022-01-30,Paid Search,False,True,2024-05-04
+46,Kenneth Huff,rodney96@gmail.com,Male,1999-09-15,Italy,New Brianfort,EUR,2025-06-25,Organic Search,True,False,
+47,Kelly Miles,hernandezveronica@yahoo.com,Female,1970-09-18,Brazil,West Danieltown,BRL,2023-11-05,Word of Mouth,False,False,
+48,Jacob Obrien,imccall@gmail.com,Female,1977-12-07,Australia,Reidton,AUD,2023-11-26,Direct,False,False,
+49,Timothy Clark,ariascaleb@gmail.com,Female,1999-07-21,France,Collinschester,EUR,2023-04-08,Influencer,True,True,2024-05-02
+50,Steve Miller PhD,ewilliams@hotmail.com,Male,2006-03-10,Brazil,South Kelly,BRL,2023-03-08,Influencer,True,False,
+51,Justin Hurley,sarah56@yahoo.com,Female,1965-05-11,Canada,East Calvinside,CAD,2022-12-26,Organic Search,True,False,
+52,Jacob Erickson,yfinley@yahoo.com,Male,1955-11-02,India,East Joyceberg,INR,2023-12-11,Word of Mouth,True,False,
+53,Deborah Williams,sjennings@yahoo.com,Female,1993-10-26,United Kingdom,South Christina,GBP,2024-09-11,Email,False,True,2025-05-10
+54,Eric Blackburn,billysims@gmail.com,Female,1953-07-10,France,Jessicamouth,EUR,2022-02-28,Referral,True,False,
+55,Anne Hardy,andrew14@yahoo.com,Male,1953-08-10,United Kingdom,Matthewsview,GBP,2022-06-05,Word of Mouth,True,False,
+56,Chelsey Fox,ujones@hotmail.com,Female,2003-11-11,Italy,West Adamhaven,EUR,2025-11-13,Affiliate,True,False,
+57,Mario White,charlesphillips@gmail.com,Female,1981-10-15,Brazil,New Stephaniechester,BRL,2024-09-27,Organic Search,True,False,
+58,Jennifer Garcia,hmontgomery@hotmail.com,Female,1957-07-18,United Kingdom,New Aaronfort,GBP,2022-03-31,Paid Search,False,False,
+59,Heather Ellis,hsalazar@hotmail.com,Female,1959-06-09,Brazil,Port Maria,BRL,2025-08-13,Organic Search,True,False,
+60,Sonya Jackson,steven35@hotmail.com,Prefer not to say,1959-12-14,Brazil,Cindyview,BRL,2022-07-31,Word of Mouth,True,True,2023-10-10
+61,James Morgan,srivera@gmail.com,Male,1991-08-23,United States,West Juliaside,USD,2023-12-16,Word of Mouth,True,False,
+62,Zachary Ramos,michael57@hotmail.com,Female,1955-07-12,Germany,New Brianview,EUR,2024-08-15,Affiliate,False,False,
+63,Ethan Frey,joeedwards@yahoo.com,Female,1973-03-09,South Africa,Lake Pamside,ZAR,2024-05-04,Organic Search,False,True,2025-09-06
+64,Jacob Duran,leahwilson@gmail.com,Prefer not to say,2004-07-14,Germany,Perezton,EUR,2025-05-29,Influencer,True,False,
+65,Nicholas Franklin,rparsons@gmail.com,Female,1998-06-02,India,Christinashire,INR,2022-06-08,Paid Social,True,False,
+66,Cindy Cannon,petertucker@yahoo.com,Male,1981-04-05,Australia,Emilyhaven,AUD,2023-06-25,Affiliate,True,False,
+67,Dawn Nixon,brandonsanchez@gmail.com,Female,1970-04-17,United States,South Lancestad,USD,2023-01-31,Word of Mouth,False,False,
+68,James Barber,brenda48@hotmail.com,Male,1958-08-19,United States,North Carlosview,USD,2025-09-21,Influencer,False,False,
+69,Ms. Kelly Holder,josephkeller@gmail.com,Non-binary,1998-08-08,Mexico,North Abigailtown,MXN,2023-04-01,Email,True,False,
+70,Eric Walker,kelsey37@yahoo.com,Female,1981-05-21,India,Warrenville,INR,2024-08-08,Referral,True,False,
+71,Alison Short,rebekah15@gmail.com,Female,1999-05-18,United States,Mitchellberg,USD,2022-05-20,Word of Mouth,False,False,
+72,Desiree Spencer,hollandalyssa@hotmail.com,Male,1980-02-21,Japan,Gonzalesberg,JPY,2023-09-26,Paid Social,True,False,
+73,Tammy Moore,yschmitt@hotmail.com,Male,1988-01-05,Australia,East Kara,AUD,2022-02-19,Paid Social,False,True,2023-10-31
+74,Henry Taylor,audreyrobles@yahoo.com,Female,1963-07-19,Canada,Timothyhaven,CAD,2022-02-25,Word of Mouth,True,True,2024-10-08
+75,Kevin Hall,mdavis@gmail.com,Non-binary,1961-01-22,India,Melissaside,INR,2025-03-20,Organic Search,True,True,2025-07-27
+76,Anna Ross,gallagherbrett@gmail.com,Female,1974-02-17,South Africa,Brianchester,ZAR,2025-04-19,Affiliate,True,False,
+77,Morgan Cummings,jason15@hotmail.com,Male,1975-07-25,Australia,New Danielshire,AUD,2022-11-28,Affiliate,False,False,
+78,Carrie Petersen,ibullock@yahoo.com,Male,1951-01-07,United States,Johnsonfort,USD,2023-07-07,Referral,True,False,
+79,Laura Velez,richardjackson@yahoo.com,Non-binary,2001-07-01,Japan,West Thomasville,JPY,2025-12-07,Email,True,False,
+80,Elizabeth Cross,jakeperkins@gmail.com,Male,1960-07-15,India,Vasquezton,INR,2023-02-26,Organic Search,False,False,
+81,Angela Brown,boltonpatrick@yahoo.com,Female,1971-11-20,Germany,Port Tonitown,EUR,2024-04-22,Paid Search,False,True,2024-07-29
+82,Hannah Montoya,bnelson@hotmail.com,Female,1994-10-12,Germany,Victoriastad,EUR,2022-08-31,Paid Social,False,True,2023-12-24
+83,Sean Kane,albertlowe@yahoo.com,Male,1990-12-04,Netherlands,Anthonyview,EUR,2025-08-11,Paid Search,True,False,
+84,Matthew Guzman,beth11@hotmail.com,Female,1958-11-18,Germany,Duanetown,EUR,2025-02-11,Referral,True,False,
+85,Richard Reyes,tara87@gmail.com,Male,2002-02-06,United States,Mcmahonland,USD,2023-05-15,Word of Mouth,True,True,2024-05-29
+86,Andrew Fernandez,mharmon@gmail.com,Female,1965-09-21,Germany,Port Misty,EUR,2024-04-11,Email,False,True,2025-09-13
+87,Jonathan Walker,sandraterry@hotmail.com,Male,1980-07-09,United Kingdom,Tonifort,GBP,2022-05-27,Direct,False,False,
+88,Nicholas Long,johnpowell@gmail.com,Female,2006-03-22,United States,Williamport,USD,2024-04-11,Paid Social,True,True,2024-06-12
+89,Kurt Wagner,fuentessamantha@yahoo.com,Female,1993-12-12,United Kingdom,Melissafort,GBP,2024-12-30,Paid Search,True,False,
+90,Dylan Foster,avaldez@hotmail.com,Male,1976-12-10,United States,Laurachester,USD,2024-10-13,Organic Search,True,False,
+91,Bradley Duncan,kgarcia@hotmail.com,Male,1963-07-18,France,South Emily,EUR,2022-07-07,Referral,True,False,
+92,James Miller,cherylstark@gmail.com,Female,1967-03-21,Canada,Grayport,CAD,2022-02-04,Word of Mouth,True,False,
+93,Patricia Anderson,debrabell@gmail.com,Female,2001-04-12,Australia,North Peter,AUD,2023-04-20,Referral,True,True,2024-02-03
+94,Justin Freeman,becky80@gmail.com,Female,1967-11-21,Canada,Bookerstad,CAD,2023-02-05,Email,False,False,
+95,Christina Gilbert,johnsonkatherine@gmail.com,Non-binary,2003-03-16,Japan,Port Stephaniefurt,JPY,2024-03-16,Referral,False,False,
+96,Danielle Jones,russellvargas@gmail.com,Male,1959-05-08,UAE,Lewisberg,AED,2023-05-27,Direct,False,False,
+97,Erica Glass,egarcia@yahoo.com,Female,1973-05-04,United States,North Joshua,USD,2023-06-07,Email,True,False,
+98,Michael Henderson,bmiller@gmail.com,Female,2005-05-25,Brazil,Maryview,BRL,2022-02-20,Email,False,False,
+99,Frank Wheeler,dominicmahoney@hotmail.com,Female,1981-12-07,Japan,Juanbury,JPY,2024-12-10,Email,True,False,
+100,Eric Huerta,anthonyhall@gmail.com,Female,2003-02-02,France,Maryside,EUR,2025-05-28,Organic Search,False,False,
+101,Wanda Ramos,brentwright@yahoo.com,Female,1969-12-10,France,Russellbury,EUR,2023-02-13,Influencer,False,False,
+102,Andrew Meyers,leslie60@gmail.com,Female,1996-12-25,United States,Dennisview,USD,2025-05-18,Influencer,False,False,
+103,James Todd,washingtondana@yahoo.com,Male,1969-04-03,Japan,Marshallton,JPY,2024-03-24,Influencer,True,False,
+104,Ashley Brown,nicholsnathan@yahoo.com,Female,1958-05-26,Canada,Williamport,CAD,2022-07-06,Email,True,False,
+105,Tammy Melton,melissa23@gmail.com,Male,1970-06-03,Canada,New Lawrence,CAD,2023-02-28,Organic Search,True,True,2023-08-16
+106,Alexis Benson,john30@yahoo.com,Male,1991-01-19,United States,Smithshire,USD,2023-01-08,Organic Search,True,False,
+107,Jerry Johnson,pquinn@hotmail.com,Female,2002-04-03,United States,West Bryanstad,USD,2024-01-28,Paid Social,True,True,2024-07-18
+108,Joshua Harris,mlewis@yahoo.com,Male,1950-11-22,India,Port Christineton,INR,2022-08-18,Email,True,True,2025-02-21
+109,Deanna Webb,amber41@yahoo.com,Male,1985-06-04,Italy,Brianachester,EUR,2025-03-03,Email,True,False,
+110,Brenda Hale,richard93@yahoo.com,Male,1993-09-21,Mexico,North Benjaminfort,MXN,2022-08-27,Referral,True,False,
+111,Kevin Alvarado,hjones@hotmail.com,Male,1975-08-17,Spain,North Tammy,EUR,2025-04-19,Affiliate,True,False,
+112,Christopher Campbell,anthonysolomon@gmail.com,Male,2000-06-06,Germany,Freemanborough,EUR,2025-08-27,Paid Search,True,False,
+113,Lisa Brown,davidsmith@yahoo.com,Female,1988-06-20,United States,Timothytown,USD,2022-12-24,Email,False,True,2024-12-03
+114,Alejandra Price,,Female,1959-01-14,United Kingdom,Pittsside,GBP,2025-01-21,Influencer,True,False,
+115,Samuel Keller,gwilliams@gmail.com,Female,1976-08-05,India,Dawsonberg,INR,2022-04-24,Word of Mouth,False,True,2023-11-30
+116,Alicia Dillon,angel24@yahoo.com,Female,1976-05-22,France,East Douglasstad,EUR,2022-09-23,Referral,False,True,2025-04-07
+117,Crystal James,stephaniecohen@gmail.com,Female,1964-02-21,France,North Kevin,EUR,2022-07-05,Affiliate,True,False,
+118,Ariana Stewart,cmeyers@hotmail.com,Female,1975-05-11,Japan,Bethchester,JPY,2024-12-01,Direct,False,False,
+119,Kim Lopez,kenneth14@yahoo.com,Male,1971-01-23,Japan,South William,JPY,2024-09-19,Paid Search,True,False,
+120,Judith House,cstephens@gmail.com,Female,1986-01-04,India,New Taylortown,INR,2023-02-16,Referral,True,False,
+121,David Moreno,vaughnnathaniel@hotmail.com,Female,2006-10-21,India,Edwardsmouth,INR,2024-05-13,Email,True,False,
+122,James Moore,wjohnson@hotmail.com,Male,1957-03-15,India,West Cherylmouth,INR,2022-06-13,Paid Search,True,False,
+123,Harold Garrett,elizabethorr@hotmail.com,Female,1995-04-08,India,New Davidstad,INR,2023-05-26,Email,True,False,
+124,William Mason,matthewford@hotmail.com,Female,1962-10-07,United Kingdom,Petersonburgh,GBP,2024-05-29,Organic Search,False,False,
+125,Lori Johns,brendathompson@hotmail.com,Female,1969-08-07,Australia,East Ronaldmouth,AUD,2025-09-30,Paid Social,True,False,
+126,Robin Johnson,chasejessica@hotmail.com,Female,1965-07-17,Italy,Port Jennifer,EUR,2022-09-27,Referral,False,False,
+127,Diana Hernandez,stephaniegreen@gmail.com,Male,1956-04-21,United States,Lake Bonnieberg,USD,2025-01-13,Paid Social,False,False,
+128,Mary Miller,heather09@yahoo.com,Female,1998-05-09,United States,Maryview,USD,2024-04-06,Direct,True,False,
+129,Tyler Salazar,imorrow@hotmail.com,Male,2006-10-06,Canada,Monicashire,CAD,2025-01-13,Direct,True,False,
+130,Crystal Allen,jason84@hotmail.com,Female,1965-01-26,Germany,Jimenezberg,EUR,2023-12-10,Referral,False,False,
+131,Wesley Browning,christinaschmitt@yahoo.com,Male,1990-02-15,Brazil,Robertport,BRL,2025-01-31,Email,False,False,
+132,Joshua Clark,jon28@yahoo.com,Male,2006-01-01,UAE,Edwardmouth,AED,2024-12-07,Direct,False,False,
+133,Joshua Mcbride,ewilson@yahoo.com,Female,1977-11-08,United Kingdom,Thomasburgh,GBP,2024-03-12,Word of Mouth,True,False,
+134,Ellen Thornton,lisabarry@gmail.com,Female,1950-05-27,Australia,Angelaland,AUD,2025-12-17,Email,False,False,
+135,Brandy Forbes,hicksmelissa@gmail.com,Female,1960-05-26,Spain,North Joanna,EUR,2023-04-29,Email,False,False,
+136,Brianna Fitzpatrick,ucox@hotmail.com,Male,1974-11-13,United States,Williamchester,USD,2022-11-17,Paid Social,True,False,
+137,Emily Grant,nathanjones@hotmail.com,Male,1962-08-12,Germany,Romeroshire,EUR,2022-03-06,Organic Search,True,False,
+138,Bailey Stewart,davidbaker@yahoo.com,Male,1979-09-18,France,East Katie,EUR,2022-08-06,Email,True,True,2023-06-13
+139,Monica Cannon,rmurphy@hotmail.com,Male,1968-11-04,United States,Vasquezchester,USD,2025-12-15,Referral,False,False,
+140,Jennifer Jenkins,stevenkerr@hotmail.com,Female,1982-12-04,Netherlands,East Sherri,EUR,2023-08-20,Paid Social,True,False,
+141,Timothy Shannon,gcooley@yahoo.com,Male,1958-04-16,Australia,Gouldborough,AUD,2022-02-06,Affiliate,True,False,
+142,Denise Maxwell,jdennis@gmail.com,Male,1981-08-06,Germany,Port Laura,EUR,2022-09-25,Paid Social,True,False,
+143,Cody Farmer,,Male,1955-03-22,Netherlands,Brianmouth,EUR,2022-11-28,Affiliate,False,True,2025-08-16
+144,Debra Bradley,beckerfelicia@gmail.com,Female,1959-06-18,Brazil,West Bryan,BRL,2023-05-12,Direct,False,True,2025-10-19
+145,David Mcdaniel,bbrown@yahoo.com,Male,1959-11-25,Japan,Lake Stephanie,JPY,2023-05-28,Word of Mouth,True,False,
+146,Michael Woods,maria03@yahoo.com,Male,1985-11-01,Brazil,Kennethton,BRL,2023-02-17,Paid Social,False,True,2023-03-22
+147,Lisa Joseph,johnlewis@hotmail.com,Male,1951-11-26,Brazil,Palmerport,BRL,2025-06-21,Word of Mouth,True,False,
+148,Samuel Henry,bclark@hotmail.com,Male,1967-01-03,Mexico,Port Ericbury,MXN,2022-08-07,Organic Search,False,True,2025-06-02
+149,Corey Johnson,gcooley@yahoo.com,Female,1995-07-19,France,South Michael,EUR,2024-01-21,Influencer,True,True,2024-09-12
+150,Alexis Nelson,pmarquez@hotmail.com,Male,1997-02-05,United States,Nicoleton,USD,2022-02-03,Word of Mouth,True,False,
+151,Patrick Mcneil,baileymarshall@gmail.com,Female,1977-08-21,Germany,Irwinborough,EUR,2024-04-02,Paid Social,True,False,
+152,Andrea Ho,valeriedavis@hotmail.com,Female,1980-09-17,Australia,Crystalstad,AUD,2024-08-25,Paid Social,True,False,
+153,Dr. Katherine Nguyen,matthewwright@yahoo.com,Male,1983-10-18,Brazil,Josefurt,BRL,2023-05-13,Word of Mouth,False,False,
+154,David Sullivan,cmedina@gmail.com,Non-binary,1952-07-23,United Kingdom,South Michaelland,GBP,2022-10-21,Direct,True,False,
+155,Nicolas James,xburns@hotmail.com,Male,1980-07-22,Netherlands,New Willie,EUR,2025-01-22,Paid Social,True,False,
+156,Logan Newton,ybrooks@hotmail.com,Male,1972-09-17,Spain,North Stacyland,EUR,2025-03-26,Affiliate,False,False,
+157,Kelly Liu,lancevasquez@hotmail.com,Male,1977-07-03,Germany,East Johnville,EUR,2025-04-28,Paid Search,False,False,
+158,Kelly Hayes,joanne60@hotmail.com,Prefer not to say,1982-03-23,United States,Amandaberg,USD,2025-05-01,Direct,False,False,
+159,Amanda Forbes,dcarney@hotmail.com,Male,1966-07-20,Italy,Strongberg,EUR,2025-11-13,Paid Social,False,False,
+160,Jennifer Moss,chenkristin@gmail.com,Female,1959-08-01,France,Port Rhondaton,EUR,2023-01-17,Affiliate,False,False,
+161,Kelli Mccoy,thomaschelsea@gmail.com,Male,2004-07-20,Brazil,Lake Randychester,BRL,2023-05-19,Word of Mouth,False,False,
+162,Eddie Sanders,lewisjames@hotmail.com,Female,1988-09-06,Mexico,Williamsport,MXN,2023-08-18,Word of Mouth,False,False,
+163,Ronald Murray,sarahking@yahoo.com,Prefer not to say,1985-09-03,Brazil,North Jacob,BRL,2025-12-18,Direct,False,False,
+164,Louis Brown,janicerodriguez@gmail.com,Male,1962-10-12,United States,Campbelltown,USD,2024-09-21,Influencer,True,True,2024-12-05
+165,Brenda Gallegos,mitchellapril@gmail.com,Male,1976-06-14,Brazil,Leeland,BRL,2024-02-19,Influencer,True,False,
+166,Nathan Wilson,jessica74@yahoo.com,Female,1991-02-07,Australia,South Kenneth,AUD,2022-04-28,Paid Search,True,True,2024-10-10
+167,Teresa Horton,mhanson@hotmail.com,Female,1950-07-04,Mexico,Lake Jimmy,MXN,2025-09-17,Word of Mouth,True,False,
+168,Jason Hayes,ronnie83@yahoo.com,Female,1968-01-05,France,New Peter,EUR,2025-07-05,Influencer,True,False,
+169,Kevin Marquez,fernandogarza@gmail.com,Female,1966-07-20,UAE,Johnfort,AED,2022-10-21,Paid Search,True,False,
+170,Jesse Wright,tracy82@gmail.com,Female,1984-04-27,Spain,North Christopher,EUR,2023-07-01,Paid Social,True,True,2024-05-15
+171,Susan Hogan,dtodd@gmail.com,Male,1981-09-20,United States,West Henryborough,USD,2022-08-26,Word of Mouth,False,False,
+172,Becky Wilson,nicholas94@gmail.com,Female,1994-04-08,Canada,Hayesburgh,CAD,2022-07-27,Referral,False,False,
+173,Jack Mills,jason75@hotmail.com,Male,1980-06-10,Germany,Joshuamouth,EUR,2024-10-04,Organic Search,True,False,
+174,Richard Hunt,scott82@yahoo.com,Female,1985-11-22,United States,Martinburgh,USD,2023-03-18,Organic Search,False,False,
+175,Jamie James,steve41@gmail.com,Male,1998-12-18,India,Jordantown,INR,2025-07-04,Paid Social,True,False,
+176,Susan Cunningham,theath@gmail.com,Female,1975-05-17,Canada,Lake Charles,CAD,2023-01-31,Affiliate,True,False,
+177,Brittany Melton,scottconley@yahoo.com,Male,1963-06-16,Germany,Port Sandraborough,EUR,2023-11-13,Paid Social,True,False,
+178,Michael Barnes,katiesalazar@yahoo.com,Female,1952-11-22,United Kingdom,Jasmineport,GBP,2024-06-25,Influencer,False,False,
+179,Randy Griffin,hoffmanjames@yahoo.com,Male,1984-04-24,Mexico,West Carol,MXN,2022-02-22,Paid Search,False,False,
+180,Autumn Anderson,debraford@hotmail.com,Male,1964-01-22,India,Foxberg,INR,2025-11-05,Organic Search,False,False,
+181,Marcus King,alexandriadaniels@yahoo.com,Male,1997-03-11,Australia,West Katherine,AUD,2025-11-15,Paid Social,True,False,
+182,Scott Stephens,chapmandawn@yahoo.com,Male,1970-09-04,Netherlands,Brittanyton,EUR,2022-05-27,Organic Search,False,False,
+183,Stephen Young,greenenicole@yahoo.com,Male,1976-08-14,India,South Gregoryside,INR,2025-11-07,Paid Social,True,False,
+184,Karen Ortiz,mcclainchristina@yahoo.com,Prefer not to say,1986-04-22,United States,Ericbury,USD,2024-12-11,Referral,False,False,
+185,Kyle Sanchez,samanthadouglas@yahoo.com,Male,1959-06-10,Italy,North Alison,EUR,2022-05-16,Paid Social,True,False,
+186,Lisa Grant,mjones@gmail.com,Female,1958-10-24,Spain,Snydermouth,EUR,2024-04-20,Paid Search,True,False,
+187,Amber Hernandez,xmorris@hotmail.com,Non-binary,1984-09-27,Italy,North Jennifer,EUR,2024-01-22,Paid Search,True,True,2024-11-05
+188,Amanda Nash,justin60@yahoo.com,Male,1964-09-15,United Kingdom,Luisburgh,GBP,2025-04-16,Influencer,False,False,
+189,Sara Evans,rollinsmichelle@hotmail.com,Female,1976-07-09,United States,Ryanshire,USD,2023-09-29,Influencer,True,False,
+190,Amber Butler,hallchristopher@yahoo.com,Male,1962-05-18,France,Robertfurt,EUR,2022-09-12,Affiliate,True,False,
+191,Michael Carr,joseph12@hotmail.com,Male,1981-02-16,Brazil,Deanview,BRL,2025-05-29,Paid Search,True,False,
+192,Linda Cobb,nparks@yahoo.com,Prefer not to say,1978-09-19,Spain,East Johnnyland,EUR,2024-04-02,Referral,False,False,
+193,Jesse Riley,monique57@yahoo.com,Male,2004-10-07,United States,Pricestad,USD,2023-04-18,Email,True,False,
+194,Anna Evans,carlsontroy@hotmail.com,Male,1997-01-07,France,Harrishaven,EUR,2025-09-16,Email,True,False,
+195,James Jones,,Female,1996-06-17,United States,North Melissa,USD,2025-11-27,Organic Search,True,False,
+196,Joshua Carter,michaelfletcher@yahoo.com,Female,1984-10-03,South Africa,Lake Brookefurt,ZAR,2022-12-01,Word of Mouth,True,True,2023-06-01
+197,Michael Hill,ecampbell@yahoo.com,Male,1978-09-22,Germany,Lake Alishaberg,EUR,2022-10-27,Direct,False,False,
+198,Kelly Dominguez,salasjacob@yahoo.com,Prefer not to say,1960-05-10,Canada,Christopherstad,CAD,2023-04-08,Organic Search,False,False,
+199,Ashley Blair,sandramyers@yahoo.com,Female,1981-08-04,Japan,North Seth,JPY,2025-03-16,Paid Social,False,True,2025-04-27
+200,Victoria Webb,danadawson@yahoo.com,Female,1996-04-24,Netherlands,West Joseph,EUR,2024-05-29,Word of Mouth,True,False,

@@ -1,0 +1,201 @@
+payment_id,order_id,payment_method,currency,amount_local,amount_usd,payment_date,payment_status,is_fraud_flag
+1,1,Debit Card,EUR,194.26,209.8,2024-12-23,Completed,False
+2,2,Buy Now Pay Later,BRL,335.99,67.2,2023-01-09,Completed,False
+3,3,Buy Now Pay Later,INR,6044.5599999999995,72.53,2024-12-16,Completed,False
+4,4,Debit Card,JPY,78635.6,526.86,2025-10-16,Completed,False
+5,5,Gift Card,BRL,2686.9900000000002,537.4,2023-12-09,Completed,False
+6,6,PayPal,CAD,23.25,17.2,2025-10-17,Completed,False
+7,7,PayPal,USD,12.37,12.37,2023-07-17,Completed,False
+8,8,Debit Card,USD,322.57,322.57,2022-06-10,Completed,False
+9,9,PayPal,JPY,60703.770000000004,406.72,2022-04-11,Completed,False
+10,10,Gift Card,INR,1844.21,22.13,2025-07-12,Completed,False
+11,11,Buy Now Pay Later,GBP,112.08,142.34,2025-05-21,Completed,False
+12,12,Debit Card,GBP,23.36,29.67,2025-02-28,Completed,False
+13,13,Debit Card,USD,148.1,148.1,2025-08-18,Completed,False
+14,14,PayPal,BRL,1008.18,201.64,2024-07-27,Completed,False
+15,15,Debit Card,BRL,1618.1299999999999,323.63,2024-02-14,Failed,False
+16,16,Buy Now Pay Later,AUD,137.56,90.79,2025-01-29,Completed,False
+17,17,Buy Now Pay Later,EUR,104.38,112.73,2024-05-02,Completed,False
+18,18,Credit Card,USD,123.81,123.81,2024-07-08,Completed,False
+19,19,Credit Card,GBP,70.26,89.23,2023-06-09,Completed,False
+20,20,Gift Card,INR,22180.94,266.17,2024-04-05,Completed,False
+21,21,Buy Now Pay Later,EUR,73.67,79.56,2022-11-25,Completed,False
+22,22,Credit Card,MXN,1791.23,105.68,2023-05-26,Completed,False
+23,23,Debit Card,JPY,12582.78,84.3,2025-12-22,Completed,False
+24,24,PayPal,AUD,292.36,192.96,2023-01-24,Completed,False
+25,25,Bank Transfer,EUR,26.86,29.01,2022-01-15,Completed,False
+26,26,Gift Card,GBP,241.82999999999998,307.12,2023-11-26,Reversed,True
+27,27,Debit Card,USD,86.7,86.7,2023-06-02,Completed,False
+28,28,Debit Card,INR,4307.84,51.69,2025-06-21,Completed,False
+29,29,Buy Now Pay Later,USD,98.3,98.3,2022-07-05,Completed,False
+30,30,Debit Card,EUR,139.65,150.82,2025-11-13,Completed,False
+31,31,Bank Transfer,EUR,256.83,277.38,2024-03-17,Completed,False
+32,32,Credit Card,EUR,86.28999999999999,93.19,2023-08-15,Completed,False
+33,33,PayPal,USD,75.05000000000001,75.05,2025-12-10,Completed,False
+34,34,Gift Card,INR,105701.10999999999,1268.41,2024-01-30,Completed,False
+35,35,Debit Card,USD,53.04,53.04,2023-11-11,Completed,False
+36,36,Buy Now Pay Later,EUR,138.92,150.03,2024-06-30,Completed,False
+37,37,Gift Card,BRL,105.0,21.0,2023-09-06,Completed,False
+38,38,Credit Card,AED,170.8,46.12,2022-11-02,Completed,False
+39,39,Bank Transfer,INR,7758.900000000001,93.11,2025-02-28,Completed,False
+40,40,Bank Transfer,GBP,166.94,212.01,2024-05-27,Completed,False
+41,41,Gift Card,JPY,10906.2,73.07,2025-07-23,Completed,False
+42,42,Bank Transfer,INR,37553.48,450.64,2024-08-30,Completed,False
+43,43,Debit Card,EUR,17.38,18.77,2024-11-25,Completed,False
+44,44,Credit Card,INR,24163.91,289.97,2024-04-01,Completed,False
+45,45,PayPal,ZAR,4067.16,223.69,2023-12-13,Completed,False
+46,46,Gift Card,USD,358.2,358.2,2023-11-30,Completed,False
+47,47,Debit Card,GBP,432.2,548.89,2022-07-29,Completed,False
+48,48,PayPal,JPY,15916.82,106.64,2024-07-17,Completed,False
+49,49,Bank Transfer,INR,1801.07,21.61,2023-01-09,Completed,False
+50,50,Buy Now Pay Later,USD,204.92,204.92,2023-10-06,Completed,False
+51,51,PayPal,CAD,294.73,218.1,2023-09-08,Completed,False
+52,52,Debit Card,USD,233.31,233.31,2025-11-30,Completed,False
+53,53,Debit Card,EUR,17.02,18.38,2024-10-10,Completed,False
+54,54,PayPal,EUR,90.97,98.25,2024-04-26,Completed,False
+55,55,Debit Card,JPY,11148.91,74.7,2023-06-19,Completed,False
+56,56,Buy Now Pay Later,USD,245.4,245.4,2025-11-22,Completed,False
+57,57,Debit Card,CAD,66.65,49.32,2022-06-29,Completed,False
+58,58,Gift Card,INR,22742.56,272.91,2022-12-24,Completed,False
+59,59,Buy Now Pay Later,BRL,318.55,63.71,2025-02-21,Completed,False
+60,60,Bank Transfer,EUR,61.82,66.77,2022-01-22,Completed,False
+61,61,Buy Now Pay Later,AUD,451.67999999999995,298.11,2023-12-31,Completed,False
+62,62,Debit Card,CAD,84.75,62.72,2025-03-14,Completed,False
+63,63,Credit Card,INR,9229.6,110.76,2025-11-08,Completed,False
+64,64,Gift Card,INR,3369.43,40.43,2023-12-17,Completed,False
+65,65,Debit Card,USD,150.32,150.32,2024-11-11,Completed,False
+66,66,PayPal,USD,56.15,56.15,2023-11-23,Completed,False
+67,67,Gift Card,USD,139.19,139.19,2024-11-30,Completed,False
+68,68,Bank Transfer,EUR,42.55,45.95,2023-11-23,Completed,False
+69,69,Debit Card,USD,78.92,78.92,2025-04-18,Completed,False
+70,70,Buy Now Pay Later,EUR,178.3,192.56,2023-12-04,Completed,False
+71,71,Buy Now Pay Later,EUR,568.33,613.8,2022-07-02,Completed,False
+72,72,Gift Card,AUD,147.32,97.23,2023-05-14,Completed,False
+73,73,Buy Now Pay Later,GBP,62.55,79.44,2023-12-19,Completed,False
+74,74,Credit Card,MXN,3042.6499999999996,179.52,2025-02-04,Completed,False
+75,75,PayPal,GBP,93.94999999999999,119.32,2025-12-12,Failed,False
+76,76,Bank Transfer,EUR,304.9,329.29,2023-12-10,Completed,False
+77,77,Debit Card,USD,83.59,83.59,2025-02-08,Completed,False
+78,78,Bank Transfer,INR,1516.05,18.19,2022-11-21,Completed,False
+79,79,Gift Card,USD,122.38,122.38,2023-11-07,Failed,False
+80,80,Debit Card,EUR,155.51,167.95,2022-10-20,Completed,False
+81,81,Bank Transfer,INR,18093.45,217.12,2022-11-15,Failed,False
+82,82,Credit Card,EUR,252.16000000000003,272.33,2023-07-01,Completed,False
+83,83,Debit Card,GBP,16.09,20.43,2024-11-30,Completed,False
+84,84,PayPal,EUR,142.44,153.84,2022-11-21,Completed,False
+85,85,Debit Card,JPY,6877.780000000001,46.08,2022-06-08,Completed,False
+86,86,Bank Transfer,JPY,11344.0,76.0,2024-02-02,Completed,False
+87,87,Bank Transfer,USD,101.63,101.63,2022-07-09,Completed,False
+88,88,Bank Transfer,EUR,275.71999999999997,297.78,2022-10-26,Completed,False
+89,89,Buy Now Pay Later,EUR,345.02,372.62,2025-02-22,Completed,False
+90,90,Bank Transfer,EUR,99.92,107.91,2023-01-15,Completed,False
+91,91,PayPal,INR,19628.17,235.54,2025-10-25,Completed,False
+92,92,Buy Now Pay Later,EUR,37.15,40.12,2024-12-03,Completed,False
+93,93,PayPal,GBP,92.91,118.0,2025-12-14,Completed,False
+94,94,Credit Card,EUR,40.83,44.1,2024-03-04,Completed,False
+95,95,Buy Now Pay Later,AUD,110.6,73.0,2023-08-06,Completed,False
+96,96,PayPal,EUR,57.07,61.64,2023-08-18,Failed,False
+97,97,Debit Card,BRL,382.83,76.57,2024-11-23,Completed,False
+98,98,Bank Transfer,INR,4620.75,55.45,2022-01-24,Completed,False
+99,99,PayPal,USD,100.24,100.24,2025-12-16,Completed,False
+100,100,Credit Card,CAD,327.5,242.35,2022-10-07,Completed,False
+101,101,Gift Card,EUR,42.25,45.63,2022-02-09,Completed,False
+102,102,PayPal,USD,721.56,721.56,2023-06-16,Completed,False
+103,103,Credit Card,INR,33756.8,405.08,2025-07-03,Completed,False
+104,104,Gift Card,EUR,355.44,383.88,2023-10-23,Completed,False
+105,105,Debit Card,EUR,367.33,396.72,2024-03-24,Completed,False
+106,106,Buy Now Pay Later,USD,67.26,67.26,2024-11-03,Completed,False
+107,107,Credit Card,AUD,459.15,303.04,2025-01-18,Completed,False
+108,108,Bank Transfer,EUR,156.45,168.97,2025-03-11,Completed,False
+109,109,PayPal,GBP,55.419999999999995,70.38,2025-03-13,Completed,False
+110,110,PayPal,USD,161.17000000000002,161.17,2023-01-02,Completed,False
+111,111,Credit Card,BRL,1133.81,226.76,2023-03-30,Completed,False
+112,112,Buy Now Pay Later,GBP,251.25,319.09,2024-01-31,Failed,False
+113,113,Buy Now Pay Later,EUR,140.08,151.29,2025-02-06,Completed,False
+114,114,Buy Now Pay Later,GBP,294.85,374.46,2022-10-19,Completed,False
+115,115,Debit Card,GBP,38.84,49.33,2025-11-22,Completed,False
+116,116,Gift Card,MXN,774.49,45.69,2025-12-14,Completed,False
+117,117,PayPal,BRL,1011.3899999999999,202.28,2022-09-09,Completed,False
+118,118,Bank Transfer,AUD,615.29,406.09,2023-04-16,Completed,False
+119,119,Gift Card,USD,28.259999999999998,28.26,2022-04-25,Completed,False
+120,120,Gift Card,EUR,4.46,4.82,2023-12-06,Completed,False
+121,121,Bank Transfer,CAD,258.90999999999997,191.59,2025-06-19,Completed,False
+122,122,Credit Card,USD,258.64,258.64,2023-03-19,Completed,False
+123,123,Credit Card,USD,29.310000000000002,29.31,2024-05-29,Completed,False
+124,124,PayPal,USD,199.13,199.13,2023-03-08,Completed,False
+125,125,Gift Card,EUR,137.44,148.44,2024-01-01,Completed,False
+126,126,Credit Card,MXN,1226.27,72.35,2023-12-21,Completed,False
+127,127,Bank Transfer,BRL,745.37,149.07,2023-10-24,Completed,False
+128,128,Buy Now Pay Later,BRL,212.28,42.46,2024-02-24,Completed,False
+129,129,Gift Card,USD,544.47,544.47,2025-03-30,Completed,False
+130,130,Credit Card,CAD,525.82,389.11,2025-02-25,Completed,False
+131,131,Gift Card,BRL,535.49,107.1,2025-08-23,Completed,False
+132,132,Bank Transfer,EUR,140.03,151.23,2023-01-29,Completed,False
+133,133,Debit Card,EUR,92.08,99.45,2023-08-26,Completed,False
+134,134,Buy Now Pay Later,AUD,101.76,67.16,2022-10-26,Completed,False
+135,135,Gift Card,USD,100.74000000000001,100.74,2023-10-08,Completed,False
+136,136,Credit Card,CAD,83.99,62.15,2024-12-04,Completed,False
+137,137,Bank Transfer,USD,189.09,189.09,2024-02-11,Completed,False
+138,138,Credit Card,INR,2831.31,33.98,2022-07-14,Completed,False
+139,139,Debit Card,JPY,34622.14,231.97,2022-06-23,Completed,False
+140,140,Debit Card,EUR,10.86,11.73,2025-08-04,Completed,False
+141,141,Gift Card,INR,24920.96,299.05,2024-08-28,Completed,False
+142,142,Gift Card,MXN,5378.280000000001,317.32,2025-06-21,Completed,False
+143,143,PayPal,JPY,47238.31,316.5,2024-11-25,Completed,False
+144,144,Gift Card,AUD,90.81,59.93,2024-03-04,Completed,False
+145,145,Bank Transfer,USD,114.87,114.87,2022-12-22,Completed,False
+146,146,Bank Transfer,USD,102.96,102.96,2023-12-23,Completed,False
+147,147,Debit Card,EUR,1560.88,1685.75,2023-01-03,Completed,False
+148,148,Buy Now Pay Later,EUR,204.32999999999998,220.68,2022-01-02,Completed,False
+149,149,Buy Now Pay Later,BRL,245.47,49.09,2025-05-13,Completed,False
+150,150,Credit Card,INR,9950.66,119.41,2023-03-12,Completed,False
+151,151,Bank Transfer,EUR,85.78999999999999,92.65,2025-10-16,Completed,False
+152,152,Bank Transfer,GBP,217.81,276.62,2022-05-02,Completed,False
+153,153,Credit Card,GBP,112.05000000000001,142.3,2024-02-19,Completed,False
+154,154,Buy Now Pay Later,AED,531.19,143.42,2025-08-25,Completed,False
+155,155,Bank Transfer,EUR,66.99000000000001,72.35,2022-12-21,Completed,False
+156,156,Debit Card,USD,760.14,760.14,2024-02-07,Completed,False
+157,157,Gift Card,EUR,441.94,477.3,2022-12-13,Completed,False
+158,158,Buy Now Pay Later,JPY,35715.49,239.29,2023-10-27,Completed,False
+159,159,Buy Now Pay Later,BRL,65.74,13.15,2023-03-17,Completed,False
+160,160,Buy Now Pay Later,INR,3575.49,42.91,2022-11-29,Completed,False
+161,161,Gift Card,USD,113.35,113.35,2022-09-18,Completed,False
+162,162,Gift Card,MXN,2703.36,159.5,2022-03-15,Completed,False
+163,163,PayPal,EUR,127.31,137.49,2025-04-04,Completed,False
+164,164,PayPal,GBP,151.51,192.42,2022-07-03,Failed,False
+165,165,Bank Transfer,AUD,73.71,48.65,2024-02-06,Failed,False
+166,166,Gift Card,AUD,22.93,15.13,2023-01-29,Completed,False
+167,167,Buy Now Pay Later,EUR,31.37,33.88,2022-06-05,Completed,False
+168,168,Gift Card,EUR,125.32,135.35,2022-11-07,Completed,False
+169,169,Debit Card,EUR,75.11,81.12,2022-01-19,Completed,False
+170,170,Buy Now Pay Later,AUD,17.01,11.23,2025-11-21,Completed,False
+171,171,Credit Card,EUR,74.34,80.29,2024-10-19,Completed,False
+172,172,Debit Card,AUD,66.94,44.18,2025-11-29,Completed,False
+173,173,Bank Transfer,EUR,250.08,270.09,2024-06-10,Completed,False
+174,174,Debit Card,GBP,29.119999999999997,36.98,2025-08-19,Completed,False
+175,175,PayPal,USD,144.31,144.31,2024-12-07,Completed,False
+176,176,Debit Card,USD,38.989999999999995,38.99,2024-11-30,Completed,False
+177,177,Buy Now Pay Later,INR,15355.239999999998,184.26,2025-09-08,Completed,False
+178,178,Debit Card,CAD,423.15999999999997,313.14,2023-07-23,Completed,False
+179,179,PayPal,EUR,35.74,38.6,2022-07-05,Completed,False
+180,180,Buy Now Pay Later,USD,96.55000000000001,96.55,2023-01-28,Reversed,True
+181,181,Buy Now Pay Later,ZAR,2797.31,153.85,2022-03-29,Completed,False
+182,182,Debit Card,GBP,171.17000000000002,217.39,2023-07-26,Completed,False
+183,183,Credit Card,EUR,39.12,42.25,2023-07-07,Completed,False
+184,184,Buy Now Pay Later,EUR,13.95,15.07,2022-11-22,Completed,False
+185,185,Buy Now Pay Later,CAD,171.28,126.75,2023-01-01,Completed,False
+186,186,Gift Card,EUR,296.46,320.18,2025-01-08,Completed,False
+187,187,Bank Transfer,EUR,116.39,125.7,2024-07-11,Completed,False
+188,188,Buy Now Pay Later,CAD,230.95,170.9,2024-11-16,Completed,False
+189,189,Debit Card,ZAR,1852.3999999999999,101.88,2025-01-05,Completed,False
+190,190,Gift Card,USD,74.98,74.98,2022-12-03,Completed,False
+191,191,PayPal,INR,5334.83,64.02,2025-12-08,Completed,False
+192,192,Debit Card,USD,68.45,68.45,2023-06-15,Failed,False
+193,193,Buy Now Pay Later,USD,230.16,230.16,2022-12-06,Completed,False
+194,194,PayPal,CAD,390.26,288.79,2024-12-25,Completed,False
+195,195,Bank Transfer,INR,11656.68,139.88,2023-10-14,Completed,False
+196,196,Debit Card,EUR,55.559999999999995,60.0,2022-10-18,Completed,False
+197,197,Bank Transfer,USD,182.6,182.6,2025-08-05,Completed,False
+198,198,Bank Transfer,USD,65.52,65.52,2024-06-15,Completed,False
+199,199,Debit Card,EUR,67.75,73.17,2024-09-06,Completed,False
+200,200,Credit Card,USD,143.01,143.01,2024-02-09,Completed,False

@@ -1,0 +1,201 @@
+product_id,product_name,brand,category_id,supplier_id,unit_cost_usd,unit_price_usd,currency,weight_kg,launch_date,is_active
+1,Compact Lamp 371,Cortez-Olson,4,88,57.31,92.3,USD,0.07,2023-12-31,True
+2,Max Chair 746,Hinton-Lane,6,171,53.27,61.26,USD,0.4,2022-09-16,True
+3,Max Bottle 367,"Mckinney, Richardson and Chapman",7,140,46.43,90.95,USD,1.12,2025-09-07,True
+4,Deluxe Desk 588,Evans-Cannon,20,29,9.34,10.74,USD,0.21,2025-05-15,True
+5,Ultra Camera 488,Butler-French,3,117,6.77,10.57,USD,0.18,2022-01-03,True
+6,Ultra Camera 237,Solis-West,8,176,32.61,49.0,USD,1.71,2023-07-30,False
+7,Essential Camera 756,Arnold PLC,9,133,56.77,104.89,USD,0.92,2025-10-07,True
+8,Smart Mixer 759,Krause Ltd,17,46,46.83,79.87,USD,1.0,2023-12-16,True
+9,Ultra Camera 774,Gutierrez-White,10,26,16.64,32.55,USD,1.13,2025-05-17,False
+10,Premium Lamp 848,King-Garrison,20,91,31.66,47.22,USD,1.56,2022-05-11,False
+11,Ultra Charger 735,Burke-Norton,15,95,32.16,46.97,USD,1.08,2023-09-19,True
+12,Classic Backpack 910,Adkins-Meyer,15,71,18.8,32.41,USD,1.59,2025-06-25,True
+13,Premium Desk 847,"Hudson, Bennett and Gray",16,22,19.55,37.32,USD,3.39,2022-10-12,True
+14,Pro Speaker 400,"Velez, Ward and Harrison",4,24,17.96,33.18,USD,1.73,2022-01-15,True
+15,Max Lamp 130,"Stevenson, Hancock and Newton",9,106,8.09,13.73,USD,0.5,2024-12-08,True
+16,Essential Bottle 599,Vasquez-Galloway,12,189,8.87,14.81,USD,0.35,2022-05-02,True
+17,Eco Tablet 966,Russell-Hayes,5,120,8.75,13.9,USD,2.54,2023-03-16,True
+18,Compact Charger 399,"Edwards, Arnold and Smith",3,88,3.9,6.72,USD,0.6,2025-03-31,True
+19,Deluxe Sneakers 941,"Thomas, White and Jensen",3,187,18.7,41.34,USD,2.44,2025-07-26,True
+20,Deluxe Backpack 974,Kent Inc,16,139,15.85,24.21,USD,0.1,2022-07-10,True
+21,Essential Monitor 620,"Campbell, Pruitt and Short",14,144,32.65,48.67,USD,1.3,2023-12-27,True
+22,Eco Charger 201,Medina-Arroyo,6,116,51.14,75.06,USD,0.62,2025-03-04,True
+23,Deluxe Lamp 806,Reilly-Rodriguez,15,153,54.16,92.98,USD,0.29,2023-07-26,True
+24,Smart Lamp 312,Bell-Ballard,14,101,58.95,67.79,USD,1.26,2023-05-27,False
+25,Classic Helmet 791,Thompson-Hunter,17,125,8.32,12.97,USD,0.21,2024-03-04,True
+26,Essential Toy Set 474,Bowman Group,19,124,4.53,8.44,USD,0.62,2025-02-07,True
+27,Max Chair 947,"Hester, Thompson and Daniels",18,151,38.0,54.8,USD,0.53,2022-02-28,False
+28,Classic Watch 527,"Phillips, Walters and Evans",4,180,57.05,94.48,USD,2.88,2022-03-15,True
+29,Compact Mixer 789,Owen-Mendez,16,59,66.71,148.95,USD,1.54,2022-06-05,True
+30,Pro Backpack 863,Lopez and Sons,8,140,25.44,43.23,USD,,2023-05-14,True
+31,Max Headphones 912,Smith LLC,9,7,2.73,3.14,USD,1.68,2023-02-10,True
+32,Eco Charger 993,"Wilson, Smith and Cortez",13,107,22.85,26.9,USD,0.21,2023-12-04,True
+33,Essential Backpack 808,Harris Ltd,13,180,27.11,41.33,USD,0.76,2023-03-16,True
+34,Ultra Watch 673,Lynch Ltd,9,130,50.75,68.96,USD,0.1,2024-07-02,True
+35,Pro Sneakers 816,"Tanner, Hunt and Cameron",20,54,59.54,97.11,USD,0.13,2023-04-15,True
+36,Pro Sneakers 103,Harris Ltd,4,122,37.29,56.37,USD,0.29,2025-05-05,True
+37,Essential Jacket 352,"Edwards, Arnold and Smith",2,72,9.69,18.89,USD,0.85,2023-03-29,True
+38,Premium Lamp 307,"Haynes, Mcbride and Gutierrez",1,87,6.51,8.28,USD,0.87,2022-12-23,True
+39,Deluxe Monitor 172,Cruz-Rodriguez,17,46,26.59,40.89,USD,1.51,2025-06-09,True
+40,Deluxe Tablet 230,Taylor PLC,9,125,8.06,13.42,USD,0.29,2024-08-19,True
+41,Max Watch 392,"Wong, Bernard and Smith",9,40,62.03,105.6,USD,0.82,2022-03-12,True
+42,Ultra Mug 357,"Hensley, Lopez and Baker",13,89,3.55,5.84,USD,,2022-08-10,True
+43,Premium Lamp 905,Hess PLC,9,188,27.39,31.5,USD,0.86,2022-03-13,True
+44,Compact Notebook 410,Allen-Smith,12,152,21.92,35.62,USD,1.61,2025-03-06,True
+45,Essential Tablet 945,Wright-Davis,2,83,13.65,21.22,USD,1.22,2024-07-05,True
+46,Essential Blender 839,Solis-West,4,194,7.15,13.29,USD,1.04,2025-09-24,True
+47,Ultra Watch 492,Jackson Inc,19,3,2.57,4.67,USD,0.94,2023-04-25,True
+48,Eco Helmet 979,"Turner, Miller and Hubbard",10,192,10.19,17.04,USD,2.5,2022-03-11,False
+49,Ultra Watch 433,"Ramirez, Walker and Ray",4,71,10.36,17.55,USD,0.54,2023-11-01,True
+50,Essential Bottle 709,Williams-Juarez,8,165,44.73,89.72,USD,2.13,2022-04-27,True
+51,Pro Notebook 289,"Gordon, Wilson and Olson",7,190,8.13,15.81,USD,1.24,2022-07-31,True
+52,Eco Monitor 227,Clark-Figueroa,6,121,24.72,41.59,USD,1.5,2025-02-23,True
+53,Pro Tablet 761,Taylor-Barry,6,123,5.14,11.53,USD,0.35,2023-07-08,True
+54,Premium Backpack 795,"Moon, Farmer and Hill",15,150,25.34,35.77,USD,2.05,2025-07-09,False
+55,Classic Mixer 281,Welch-Thomas,3,48,2.19,2.73,USD,0.92,2024-01-21,False
+56,Max Chair 972,"Morrison, Parsons and Brandt",7,36,108.39,173.07,USD,0.48,2024-08-04,True
+57,Classic Mixer 551,Ray Ltd,10,69,14.48,21.54,USD,0.13,2025-05-02,True
+58,Pro Jacket 464,Hunter PLC,11,96,2.0,2.3,USD,0.87,2023-11-05,True
+59,Ultra Toy Set 224,Christian-Booth,18,149,8.62,12.1,USD,1.26,2023-04-12,False
+60,Premium Lamp 263,"Monroe, Chapman and Barton",19,52,7.48,12.74,USD,0.06,2025-01-27,True
+61,Classic Bottle 459,"Haney, Dillon and Jackson",6,113,9.11,14.42,USD,0.3,2025-04-27,True
+62,Classic Watch 404,"Blackwell, James and Hogan",11,1,11.84,16.19,USD,0.84,2023-03-14,False
+63,Smart Desk 619,"Johnston, Coleman and Scott",1,7,9.06,14.61,USD,1.06,2025-04-16,True
+64,Smart Mixer 574,"Hensley, Lopez and Baker",13,194,7.89,12.92,USD,0.36,2025-12-18,True
+65,Max Bottle 294,"Gray, Montoya and Miller",4,171,5.8,10.52,USD,1.22,2022-10-10,True
+66,Premium Monitor 291,Mendoza-Garza,2,173,34.45,48.49,USD,0.72,2025-05-23,True
+67,Eco Bottle 895,Reyes and Sons,14,66,48.47,90.26,USD,1.14,2022-05-07,True
+68,Classic Notebook 688,"Gonzalez, Gross and Sims",4,103,13.08,16.65,USD,0.81,2025-07-19,True
+69,Essential Headphones 455,Martinez and Sons,10,135,16.19,23.46,USD,0.06,2025-07-24,True
+70,Max Mug 794,Baker LLC,3,51,5.97,12.59,USD,2.56,2025-06-02,True
+71,Pro Camera 145,West-Wilson,15,149,17.53,22.66,USD,2.39,2023-05-25,True
+72,Classic Mug 448,Johns Ltd,16,139,20.23,28.37,USD,0.53,2025-09-24,True
+73,Ultra Mixer 782,"Carpenter, Lynn and Howard",12,82,13.5,16.52,USD,3.13,2024-03-19,True
+74,Essential Desk 731,"Valencia, Joseph and Walls",17,87,23.49,31.75,USD,1.55,2022-04-05,True
+75,Essential Mug 391,Sims-Anderson,9,62,21.71,35.64,USD,2.48,2025-05-25,True
+76,Smart Bottle 701,"Baker, Martin and Singleton",4,161,6.37,11.54,USD,1.6,2025-08-19,False
+77,Smart Camera 248,Bryant and Sons,4,198,48.12,76.72,USD,0.69,2023-03-19,True
+78,Essential Headphones 526,"Baker, Martin and Singleton",5,200,13.64,20.5,USD,0.99,2022-12-29,True
+79,Smart Monitor 528,Ruiz-Austin,5,155,74.29,91.17,USD,0.52,2024-04-10,True
+80,Pro Notebook 293,"Johnston, Coleman and Scott",7,70,24.01,33.18,USD,0.15,2023-06-09,True
+81,Classic Chair 249,"Hensley, Lopez and Baker",5,157,96.92,111.46,USD,0.53,2024-07-22,True
+82,Max Chair 555,Knight PLC,12,49,47.36,86.24,USD,1.27,2023-06-26,True
+83,Deluxe Sneakers 942,"Moon, Farmer and Hill",3,180,20.18,37.17,USD,1.37,2022-11-14,True
+84,Smart Helmet 506,"Rios, Garcia and Harvey",13,54,8.58,13.62,USD,0.63,2022-12-06,True
+85,Pro Mug 876,Harris-Melton,7,81,8.75,15.16,USD,0.06,2024-08-18,True
+86,Max Headphones 858,Hanson PLC,14,19,26.57,49.5,USD,0.5,2023-10-03,True
+87,Classic Desk 966,Cruz PLC,11,17,18.71,30.5,USD,2.69,2022-01-23,True
+88,Ultra Sneakers 341,"Fields, Elliott and Mills",19,79,9.68,19.54,USD,1.22,2024-01-09,True
+89,Classic Bottle 470,"Murray, Dunn and Roberts",9,111,34.8,44.99,USD,0.69,2025-02-24,True
+90,Essential Speaker 282,Russell-Hayes,6,4,17.03,25.47,USD,0.19,2022-08-06,True
+91,Pro Mixer 263,Smith-Mills,12,170,34.99,51.07,USD,0.23,2022-12-23,True
+92,Ultra Toy Set 336,Cortez-Olson,14,23,6.84,12.27,USD,3.51,2023-06-09,True
+93,Ultra Watch 569,Vaughn LLC,9,200,40.43,47.29,USD,0.73,2025-09-15,True
+94,Deluxe Charger 758,Keith-Williams,12,55,25.81,52.51,USD,1.35,2023-05-24,True
+95,Deluxe Notebook 467,"Moreno, Barajas and Colon",10,76,48.32,85.46,USD,3.1,2025-05-08,True
+96,Deluxe Watch 830,Thompson-Hunter,7,32,39.63,84.22,USD,1.42,2024-09-12,True
+97,Max Sneakers 669,Valenzuela-Greene,7,165,15.23,24.18,USD,0.65,2025-12-19,True
+98,Compact Monitor 285,Maldonado-Mosley,19,147,14.17,20.33,USD,0.3,2024-04-27,True
+99,Max Notebook 137,Garcia PLC,14,16,81.84,147.08,USD,0.22,2023-04-08,True
+100,Ultra Mixer 483,Carrillo-Todd,2,22,12.66,24.17,USD,0.67,2024-11-11,True
+101,Ultra Notebook 638,Wells PLC,20,122,32.25,44.69,USD,1.83,2022-05-12,True
+102,Pro Sneakers 515,Greer-Pruitt,15,174,11.67,13.42,USD,0.62,2025-02-18,True
+103,Compact Speaker 178,"Whitaker, Johnson and Williams",2,22,3.08,3.54,USD,0.18,2022-12-08,True
+104,Essential Helmet 148,"Vincent, Anderson and Mason",15,45,5.45,9.15,USD,2.02,2024-08-31,True
+105,Max Jacket 659,Andrews and Sons,12,110,23.7,48.87,USD,0.08,2024-04-26,True
+106,Classic Mixer 857,"Holmes, Stewart and Smith",19,22,30.91,37.39,USD,1.04,2022-12-19,True
+107,Deluxe Mug 833,Edwards Ltd,10,61,23.77,36.09,USD,1.49,2023-12-04,True
+108,Classic Tablet 746,King and Sons,11,3,46.12,68.97,USD,0.25,2024-01-04,True
+109,Ultra Bottle 576,"Mitchell, Johnson and Greene",7,100,23.39,50.9,USD,0.1,2025-01-24,True
+110,Max Blender 185,Smith-Mills,7,144,8.18,18.63,USD,1.96,2023-11-13,True
+111,Pro Notebook 595,"Brown, Schneider and Moore",13,83,28.07,48.49,USD,3.2,2022-03-26,True
+112,Premium Lamp 376,"Cooper, Gutierrez and Brewer",17,52,19.16,35.82,USD,5.38,2022-04-19,False
+113,Smart Blender 776,Reyes and Sons,18,85,9.8,18.24,USD,1.36,2024-08-28,True
+114,Pro Speaker 507,Kaufman-Walker,16,102,25.16,30.59,USD,0.17,2025-07-29,False
+115,Max Speaker 527,"Melton, Henry and Joyce",13,34,17.66,31.96,USD,,2023-09-28,True
+116,Compact Headphones 262,Williams and Sons,11,23,9.54,12.35,USD,4.55,2022-05-14,True
+117,Smart Mug 837,Wilson-Malone,7,37,14.01,21.7,USD,1.19,2022-09-07,True
+118,Classic Chair 966,Hammond-Lewis,16,198,58.69,113.97,USD,0.05,2025-11-26,True
+119,Premium Headphones 302,Joseph Ltd,7,145,56.99,92.57,USD,0.28,2024-10-23,True
+120,Deluxe Mug 916,Gonzalez-Marsh,6,26,19.48,37.61,USD,0.21,2022-02-16,True
+121,Pro Desk 200,Aguilar-Bender,18,61,17.31,34.44,USD,0.75,2023-01-14,False
+122,Deluxe Mug 424,Rich-Henderson,12,83,4.53,5.21,USD,0.51,2024-12-01,True
+123,Ultra Mixer 161,"Hester, Thompson and Daniels",8,37,77.28,88.87,USD,8.71,2024-07-11,True
+124,Premium Watch 481,Mills PLC,18,171,41.79,81.43,USD,0.38,2023-02-24,True
+125,Deluxe Charger 461,Evans-Cannon,20,189,32.35,63.43,USD,2.04,2024-10-13,True
+126,Eco Desk 471,Ortiz-Rodriguez,7,49,2.12,3.56,USD,0.41,2025-08-13,True
+127,Ultra Helmet 991,"Clark, Carpenter and Nguyen",11,4,17.06,29.3,USD,0.1,2025-08-07,False
+128,Eco Backpack 237,Taylor-Barry,10,54,14.67,27.4,USD,0.61,2025-04-18,True
+129,Premium Watch 660,Kent Inc,15,117,30.4,56.61,USD,0.62,2023-06-02,True
+130,Compact Blender 873,Lopez-Fletcher,20,162,10.96,16.54,USD,0.64,2022-02-06,True
+131,Pro Headphones 751,"Robinson, White and Jones",11,68,13.35,25.19,USD,2.29,2023-07-25,True
+132,Essential Charger 609,Mcdonald-Pitts,16,55,28.72,42.97,USD,1.26,2022-02-02,True
+133,Smart Speaker 785,Vasquez-Galloway,12,50,8.2,13.72,USD,1.17,2024-04-12,True
+134,Essential Sneakers 962,"Cook, Ward and Castro",18,1,9.81,16.28,USD,0.72,2024-05-30,True
+135,Classic Watch 349,Smith-Mills,9,3,19.57,26.27,USD,0.82,2023-05-15,True
+136,Eco Lamp 622,"Phillips, Walters and Evans",8,86,54.85,75.53,USD,0.05,2022-08-07,True
+137,Compact Camera 929,"Morris, Wilson and Bell",9,124,34.04,77.28,USD,0.23,2024-02-06,True
+138,Smart Tablet 162,King-Garrison,20,3,43.29,57.68,USD,0.16,2022-01-21,True
+139,Max Headphones 247,Brown LLC,13,41,17.41,29.79,USD,0.7,2023-02-08,True
+140,Max Notebook 161,Dalton-Nguyen,4,182,63.15,112.02,USD,1.35,2025-11-13,False
+141,Smart Bottle 109,Gomez-Foster,1,199,3.43,5.43,USD,1.86,2025-08-27,True
+142,Compact Speaker 110,"Smith, Caldwell and Griffin",11,129,101.5,182.85,USD,3.35,2024-07-12,False
+143,Essential Lamp 760,"Thomas, Williams and Armstrong",17,105,114.04,193.72,USD,2.01,2023-07-01,True
+144,Classic Lamp 555,Lane Inc,10,117,24.8,33.21,USD,0.12,2022-01-16,True
+145,Smart Watch 889,Jensen-Torres,12,75,34.78,61.25,USD,1.93,2024-08-07,True
+146,Essential Tablet 303,Flores Inc,16,41,15.89,22.83,USD,1.78,2023-12-18,True
+147,Premium Blender 895,"Morrison, Parsons and Brandt",11,76,13.62,28.9,USD,0.17,2024-11-07,True
+148,Pro Speaker 410,Owen-Mendez,19,140,9.49,16.41,USD,1.46,2022-08-19,True
+149,Compact Sneakers 123,West-Wilson,13,133,15.74,21.88,USD,1.31,2025-04-27,True
+150,Max Monitor 140,Ellis-Lawrence,15,136,27.12,46.18,USD,1.4,2025-03-21,True
+151,Pro Notebook 959,Gutierrez-Hawkins,16,122,24.0,31.74,USD,0.06,2023-09-18,True
+152,Premium Blender 728,Olson LLC,13,13,98.29,164.87,USD,0.61,2022-02-11,True
+153,Smart Toy Set 414,"Gray, Montoya and Miller",2,126,18.0,27.58,USD,1.3,2023-11-12,True
+154,Pro Blender 668,Thompson PLC,9,177,4.31,5.83,USD,0.24,2023-06-26,False
+155,Essential Watch 173,Waller-Chavez,3,130,72.23,97.38,USD,0.16,2025-01-16,True
+156,Compact Backpack 269,"Reynolds, Fisher and Golden",11,116,5.48,12.77,USD,0.05,2022-12-14,False
+157,Smart Mixer 994,West-Wilson,3,45,9.94,16.18,USD,1.58,2022-01-27,True
+158,Essential Charger 686,Hunter PLC,11,159,21.0,30.88,USD,1.33,2025-12-03,True
+159,Deluxe Backpack 150,"Quinn, Humphrey and Ford",7,91,23.94,33.96,USD,0.2,2022-12-19,True
+160,Essential Charger 762,Gomez-Foster,1,53,4.48,7.8,USD,0.9,2022-04-25,True
+161,Classic Tablet 200,Holt and Sons,3,98,8.4,11.83,USD,0.52,2025-06-05,True
+162,Classic Speaker 249,"Valdez, Houston and Black",11,25,4.34,5.52,USD,0.76,2024-11-17,True
+163,Smart Chair 541,"Holmes, Stewart and Smith",2,186,28.78,45.77,USD,2.3,2023-01-28,True
+164,Compact Mug 468,"Henderson, Diaz and Hill",18,141,47.71,75.76,USD,0.21,2023-11-29,True
+165,Deluxe Mixer 928,"Goodman, Peterson and Spencer",16,66,5.48,8.08,USD,0.43,2024-10-01,True
+166,Compact Bottle 706,Russell-Hayes,15,159,40.29,53.69,USD,,2025-04-07,True
+167,Classic Speaker 737,Garcia PLC,4,11,38.0,56.34,USD,0.05,2023-06-29,True
+168,Essential Headphones 566,"Morris, Wilson and Bell",16,78,9.09,13.26,USD,7.23,2022-11-09,True
+169,Compact Backpack 807,George-Stephens,13,131,2.76,3.91,USD,0.96,2022-01-22,True
+170,Deluxe Notebook 966,Hammond-Lewis,8,5,6.27,10.55,USD,0.32,2025-06-02,True
+171,Deluxe Tablet 895,Solis-West,1,142,9.62,21.82,USD,0.23,2025-04-03,True
+172,Max Headphones 997,Miller Group,11,164,65.86,131.69,USD,1.54,2025-10-19,True
+173,Pro Tablet 943,Dunn Ltd,16,119,14.78,32.26,USD,1.53,2024-12-27,True
+174,Compact Chair 678,Williams LLC,1,42,6.64,9.49,USD,2.91,2022-11-08,True
+175,Eco Lamp 919,"Powers, Clements and Cox",2,150,18.79,39.5,USD,5.47,2022-12-17,True
+176,Pro Charger 507,Bowman Group,8,68,5.13,8.56,USD,0.51,2022-12-21,True
+177,Pro Monitor 143,"Nicholson, Valentine and Robinson",11,148,26.13,49.54,USD,0.61,2023-11-01,True
+178,Classic Lamp 805,"Walsh, Wu and Hart",10,126,6.82,11.85,USD,1.49,2025-11-07,False
+179,Classic Speaker 164,Smith-Mills,9,19,7.77,11.63,USD,1.17,2024-10-05,True
+180,Essential Mixer 356,"Jones, Phillips and Arroyo",6,20,23.06,41.87,USD,2.49,2023-09-26,True
+181,Deluxe Tablet 699,Knight PLC,2,4,79.46,138.7,USD,1.51,2024-12-12,True
+182,Ultra Helmet 321,Bowers LLC,1,15,118.87,136.7,USD,0.52,2025-05-04,False
+183,Essential Jacket 140,"Campbell, Pruitt and Short",2,60,6.45,10.08,USD,1.04,2023-08-13,True
+184,Ultra Helmet 289,Sanders PLC,14,6,9.61,17.89,USD,0.97,2025-05-14,True
+185,Deluxe Bottle 179,Castro-Harvey,16,188,26.15,44.02,USD,2.19,2022-01-27,True
+186,Smart Tablet 339,"Thomas, White and Jensen",9,184,47.08,81.96,USD,0.09,2023-03-30,False
+187,Essential Mug 894,"Palmer, Bennett and Patterson",2,35,2.35,3.23,USD,1.0,2022-09-05,True
+188,Premium Mug 929,"Ochoa, Garcia and Sandoval",9,63,17.79,29.83,USD,1.52,2022-09-19,True
+189,Pro Toy Set 795,Taylor PLC,20,149,10.61,16.67,USD,0.85,2022-10-24,True
+190,Pro Toy Set 921,Taylor Group,5,133,2.91,4.48,USD,1.3,2023-06-20,False
+191,Eco Mug 939,King and Sons,10,117,4.94,6.9,USD,0.35,2024-11-24,True
+192,Essential Toy Set 580,"Wong, Bernard and Smith",11,198,9.87,18.5,USD,2.09,2024-05-14,True
+193,Smart Tablet 569,Allen-Smith,7,126,17.34,29.54,USD,0.14,2023-10-06,False
+194,Smart Desk 791,Cortez-Olson,9,134,40.74,68.17,USD,2.57,2023-12-27,True
+195,Classic Notebook 293,Butler-French,10,101,22.62,50.11,USD,0.69,2022-09-25,True
+196,Ultra Sneakers 152,"Fields, Elliott and Mills",10,106,38.58,67.21,USD,0.6,2024-12-11,True
+197,Deluxe Headphones 393,Maldonado-Mosley,15,59,16.84,33.01,USD,0.39,2025-01-07,True
+198,Eco Lamp 430,Brown LLC,12,105,8.72,14.67,USD,2.43,2024-03-12,True
+199,Compact Mug 269,"Walsh, Wu and Hart",2,184,13.94,20.83,USD,2.97,2025-04-03,True
+200,Eco Tablet 387,Nelson-Wallace,1,76,30.75,39.43,USD,0.88,2025-03-22,False
