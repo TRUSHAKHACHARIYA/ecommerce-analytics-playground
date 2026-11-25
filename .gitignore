@@ -26,5 +26,5 @@ Thumbs.db
 
 # Dash / logs
 *.log
-config.bat
 node_modules
+config.bat
