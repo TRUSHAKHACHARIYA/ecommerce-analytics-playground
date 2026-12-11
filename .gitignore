@@ -17,14 +17,15 @@ env/
 .ipynb_checkpoints/
 
 # IDE / OS
+.vscode/
 .idea/
 *.swp
 .DS_Store
 Thumbs.db
 
 # Env secrets
+.env
+.env.*
 
 # Dash / logs
 *.log
-node_modules
-config.bat
