@@ -1,5 +1,4 @@
 """E-commerce Analytics Dashboard — Plotly Dash."""
-import utils.session
 import os
 import sys
 
